@@ -411,7 +411,7 @@ body {
 }
 
 /*------scroll bar---------------------*/
-
+/* 
 ::-webkit-scrollbar {
   width: 5px;
   height: 7px;
@@ -444,7 +444,7 @@ body {
 }
 ::-webkit-scrollbar-corner {
   background: transparent;
-}
+} */
 
 
 /*-----------------------------chiller-theme-------------------------------------------------*/
@@ -566,6 +566,7 @@ body {
 .help-page-content a{
   color: #623694;
   padding-left: 2px;
+  font-weight: 600;
 }
 .help-page-content{
   font-family: 'Roboto', sans-serif;

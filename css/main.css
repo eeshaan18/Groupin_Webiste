@@ -12,7 +12,7 @@
     4.0 Promo Section
 		4.1 Promo Section 2
 		4.2 Promo Section 3
-		4.3 Promo Section 4
+		4.3 Promo Section 4g
     5.0 Content Section
 		5.1 Content Section 2
 		5.2 Content Section 3
@@ -805,20 +805,18 @@ a, a:hover, .overlay, img, .form-control, .form-control:hover, button {
     overflow: hidden;
 }
 .anim-elements .anim-element{ position: absolute; }
-.anim-elements .anim-element svg{
-width: 25px;
-height: auto;
+.anim-elements .anim-element i{
+font-size: 1.5rem;
 }
 .anim-elements .anim-element:nth-child(1) {
     color: rgba(0, 201, 157,0.6);
-    fill: rgba(0, 201, 157,0.6);
     top: 12%;
     left: 15%;
     animation: animTwo1 13s infinite linear;
     -webkit-animation: animTwo1 13s infinite linear;
 }
 .anim-elements .anim-element:nth-child(2) {
-    fill: rgba(0, 153, 229,0.30);
+    color: rgba(0, 153, 229,0.30);
     top: 15%;
     left: 45%;
     -webkit-animation: animOne 15s infinite linear;
@@ -826,16 +824,15 @@ height: auto;
 }
 .anim-elements .anim-element:nth-child(3) {
     color: rgba(100, 45, 250,.4);
-    font-size: 1rem;
+    font-size: 1.3rem;
     bottom: 20%;
     left: 30%;
     -webkit-animation: animFour1 15s infinite linear alternate;
     animation: animFour1 15s infinite linear alternate;
 }
 .anim-elements .anim-element:nth-child(4) {
-    fill: rgba(252, 162, 73,0.80);
-    width: 40px;
-    height: auto;
+    color: rgba(252, 162, 73,0.80);
+    font-size: 1.7rem !important;
     bottom: 15%;
     right: 25%;
     -webkit-animation: animFive1 15s infinite linear alternate;
@@ -843,9 +840,8 @@ height: auto;
     
 }
 .anim-elements .anim-element:nth-child(5) {
-    fill: rgba(244, 34, 104, 0.3);
-    width: 30px;
-    height: auto;
+    color: rgba(244, 34, 104, 0.3);
+    font-size: 1.4rem !important;
     top: 18%;
     right: 25%;
     -webkit-animation: animFour 15s infinite linear alternate;
@@ -4441,7 +4437,7 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 .contact-form1 .default-btn:hover { 
     color: #623694;; 
 }
-.anim-elements.contact-frm .anim-element:first-child svg{
+/* .anim-elements.contact-frm .anim-element:first-child svg{
     width: 50px;
     opacity: 0.5;
 }
@@ -4460,7 +4456,7 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 .anim-elements.contact-frm .anim-element:nth-child(3) svg{
     width: 40px;
     opacity: 0.5;
-}
+} */
 .contact-section1 .page-content h3{
     color: #fff;
 }
@@ -4577,20 +4573,27 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 }
 .anim-elements.contact-frm .anim-element:nth-child(1) {
     color: #fffffe;
-    fill: #fffffe
+    font-size: 2rem;
+    opacity: 0.5;
 }
 .anim-elements.contact-frm .anim-element:nth-child(2) {
-    fill: #fffffe
+    color: #fffffe;
+    opacity: 0.5;
+    font-size: 2rem;
 }
 .anim-elements.contact-frm .anim-element:nth-child(3) {
-    color: #fffffe
+    color: #fffffe;
+    opacity: 0.5;
 }
 .anim-elements.contact-frm .anim-element:nth-child(4) {
-    fill: #fffffe
+    color: #fffffe;
+    opacity: 0.5;
 
 }
 .anim-elements.contact-frm .anim-element:nth-child(5) {
-    fill:#fffffe
+    color:#fffffe;
+    font-size: 1.5rem;
+    opacity: 0.5;
 }
 /* /right bounce */
 @media(max-width:450px) {
@@ -4607,11 +4610,11 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 }
 @media(max-width:450px){
     ul.content-list.search-text-result li::before{
-        left: 0.3%;
+        left: 0.3% ;
     }
     ul.content-list.search-text-result li{
-        width: 100%;
-        padding-left: 8%;
+        width: 100% !important;
+        padding-left: 10% !important;
     }
 }
 
@@ -4731,4 +4734,60 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
     .gradient-heading{
         font-size: 1.7rem !important;
     }
+}
+
+/* ===================== Custom ===================== */
+.clients-thumb .ct-thumb{
+    top: 0;
+}
+/* FAQ */
+.index-faq #accordion .acc-item:not(:last-of-type){
+    margin: 0 0 10px;
+}
+.index-faq .acc-item h5 a{
+    padding: 20px 65px;
+}
+.index-faq .acc-item h5{
+    background-color: #eee9f3;
+}
+.index-faq .acc-item {
+    background-color: #fff;
+}
+.index-faq .overlay-shape-left, .overlay-shape-right{
+    opacity: 0.5;
+    z-index: 0;
+}
+.index-faq .overlay-shape-left{
+    left: -75px;
+    bottom: -296px;
+}
+.index-faq .overlay-shape-right{
+    right: -285px;
+    top: -200px;
+}
+.index-faq .active-acc h5 a:before {
+    background-color: #623694;
+    border-color: #623694;
+    color: #fff !important;
+}
+.index-faq .acc-item h5 a:before{
+    color: #623694;
+}
+.pricing-box {
+    -webkit-box-shadow: 0px 0px 30px 0px rgb(60 1 4 / 10%), 0px 0px 0px 0px rgb(248 99 107 / 0%);
+    box-shadow: 0px 0px 30px 0px rgb(60 1 4 / 10%), 0px 0px 0px 0px rgb(248 99 107 / 0%);
+}
+.index-faq #accordion .acc-item .card-body {
+    padding-bottom: 20px;
+}
+.index-faq.faq-section {
+    position: relative;
+    overflow: hidden;
+}
+.index-faq.faq-section.bg-grey {
+    background-color: #f9faff;
+}
+.index-faq .acc-item.active-acc {
+    box-shadow: 0px 3px 20px 0px rgb(50 65 80 / 10%);
+    transition: box-shadow 0.3s linear;
 }

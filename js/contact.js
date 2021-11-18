@@ -1,11 +1,17 @@
 var appUrl = 'https://www.groupin.app/ajax-request.php';
+// var appUrl = 'http://localhost/groupinapp/ajax-request.php';
 
 function submit_early_access(formid){
+    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
     var flag = 1;
     $('#div_' + formid + ' .errors').html('').show();
     var email_address = $('#' + formid + ' #email_address').val();
     if (email_address == "") {
-        $('#div_'+formid+' #email_address').html('This field is required');
+        $('#error_email_address').html('We need your email to notify you');
+        flag = 0;
+    }
+    if(!emailPattern.test(email_address)) {
+        $('#error_email_address').html('Please enter valid email');
         flag = 0;
     }
     if (flag == 0) {
@@ -15,7 +21,7 @@ function submit_early_access(formid){
         $.ajax({
             url: appUrl,
             type: 'post',
-            data: '&nodename=earlyaccess&email_address' + email_address,
+            data: '&nodename=earlyaccess&email_address=' + email_address,
             success: function (response) {
                 $("#" +formid+ " .btnsubmit").prop("disabled", false);
                 try {
@@ -44,6 +50,9 @@ function submit_early_access(formid){
 
 
 function send_contact_us(formid) {
+    var mobilePattern= /[0-5]{1}[0-9]{9}/;
+    var mobilePatternChar =/[^0-9]/g;
+    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
     var flag = 1;
     $('#' + formid + ' .errors').html('').show();
     var fullname = $('#' + formid + ' #fullname').val();
@@ -51,19 +60,35 @@ function send_contact_us(formid) {
     var mobilenumber = $('#' + formid + ' #mobilenumber').val();
     var message = $('#' + formid + ' #message').val();
     if (fullname == "") {
-        $('#error_fullname').html('This field is required');
+        $('#error_fullname').html('Name is required');
         flag = 0;
     }
+    if (fullname.length < 3) {
+        $('#error_fullname').html('Name should contains more than 2 letters');
+        flag = 0;
+    }    
     if (emailaddress == "") {
-        $('#error_emailaddress').html('This field is required');
+        $('#error_emailaddress').html('email is required');
+        flag = 0;
+    }
+    if(!emailPattern.test(emailaddress)) {
+        $('#error_emailaddress').html('Please enter valid email');
         flag = 0;
     }
     if (mobilenumber == "") {
-        $('#error_mobilenumber').html('This field is required');
+        $('#error_mobilenumber').html('Mobile number is required');
         flag = 0;
     }
-    if (message == "") {
-        $('#error_message').html('This field is required');
+    if(mobilenumber.length!=10) {
+        $('#error_mobilenumber').html('Please enter 10 digit mobile number');
+        flag = 0;
+    }
+    if(mobilePattern.test(mobilenumber)) {
+        $('#error_mobilenumber').html('Please enter valid number');
+        flag = 0;
+    }
+    if(mobilePatternChar.test(mobilenumber)) {
+        $('#error_mobilenumber').html('Please enter only numbers');
         flag = 0;
     }
     if (flag == 0) {
@@ -101,6 +126,9 @@ function send_contact_us(formid) {
 }
 
 function submit_enquiry(formid) {
+    var mobilePattern= /[0-5]{1}[0-9]{9}/;
+    var mobilePatternChar =/[^0-9]/g;
+    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
     var flag = 1;
     $('#' + formid + ' .errors').html('').show();
     var enq_full_name = $('#' + formid + ' #enq_full_name').val();
@@ -110,23 +138,43 @@ function submit_enquiry(formid) {
     var enq_message = $('#' + formid + ' #enq_message').val();
     var enq_partner_type = $('#' + formid + ' #enq_partner_type').val();
     if (enq_full_name == "") {
-        $('#error_enq_full_name').html('This field is required');
+        $('#error_enq_full_name').html('Please write your name');
         flag = 0;
     }
+    if (enq_full_name.length < 3) {
+        $('#error_enq_full_name').html('Name should contains more than 2 letters');
+        flag = 0;
+    } 
     if (enq_mobile_number == "") {
-        $('#error_enq_mobile_number').html('This field is required');
+        $('#error_enq_mobile_number').html('Mobile number not provided');
+        flag = 0;
+    }
+    if(enq_mobile_number.length!=10) {
+        $('#error_enq_mobile_number').html('Please enter 10 digit mobile number');
+        flag = 0;
+    }
+    if(mobilePattern.test(enq_mobile_number)) {
+        $('#error_enq_mobile_number').html('Please enter valid number');
+        flag = 0;
+    }
+    if(mobilePatternChar.test(enq_mobile_number)) {
+        $('#error_enq_mobile_number').html('Please enter only numbers');
         flag = 0;
     }
     if (enq_email_address == "") {
-        $('#error_enq_email_address').html('This field is required');
+        $('#error_enq_email_address').html('E-mail not provided');
+        flag = 0;
+    }
+    if(!emailPattern.test(enq_email_address)) {
+        $('#error_enq_email_address').html('Please enter valid email');
         flag = 0;
     }
     if (enq_partner_type == "") {
-        $('#error_enq_partner_type').html('This field is required');
+        $('#error_enq_partner_type').html('Select your partnership');
         flag = 0;
     }
     if (enq_message == "") {
-        $('#error_enq_message').html('This field is required');
+        $('#error_enq_message').html('Share your Enquiry');
         flag = 0;
     }
     if (flag == 0) {
@@ -164,6 +212,9 @@ function submit_enquiry(formid) {
 }
 
 function submit_job_application(formid) {
+    var mobilePattern= /[0-5]{1}[0-9]{9}/;
+    var mobilePatternChar =/[^0-9]/g;
+    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
     var flag = 1;
     $('#' + formid + ' .errors').html('').show();
     var name = $('#' + formid + ' #name').val();
@@ -172,23 +223,47 @@ function submit_job_application(formid) {
     var experience = $('#' + formid + ' #experience').val();
     var resume = $('#' + formid + ' #resume').val();
     if (name == "") {
-        $('#error_name').html('This field is required');
+        $('#error_name').html('Your name is required');
+        flag = 0;
+    }
+    if (name.length < 3) {
+        $('#error_name').html('Name should contains more than 2 letters');
         flag = 0;
     }
     if (email_address == "") {
-        $('#error_email_address').html('This field is required');
+        $('#error_email_address').html('Your email address is required');
+        flag = 0;
+    }
+    if(!emailPattern.test(email_address)) {
+        $('#error_email_address').html('Please enter valid email');
         flag = 0;
     }
     if (mobile_number == "") {
-        $('#error_mobile_number').html('This field is required');
+        $('#error_mobile_number').html('Mobile number is required');
+        flag = 0;
+    }
+    if(mobile_number.length!=10) {
+        $('#error_mobile_number').html('Please enter 10 digit mobile number');
+        flag = 0;
+    }
+    if(mobilePattern.test(mobile_number)) {
+        $('#error_mobile_number').html('Please enter valid number');
+        flag = 0;
+    }
+    if(mobilePatternChar.test(mobile_number)) {
+        $('#error_mobile_number').html('Please enter only numbers');
+        flag = 0;
+    }
+    if (mobile_number == "") {
+        $('#error_position').html('You have to select position');
         flag = 0;
     }
     if (experience == "") {
-        $('#error_experience').html('This field is required');
+        $('#error_experience').html('You have to give your experience');
         flag = 0;
     }
     if (resume == "") {
-        $('#error_resume').html('This field is required');
+        $('#error_resume').html('Resume not uploaded');
         flag = 0;
     }
     if (flag == 0) {

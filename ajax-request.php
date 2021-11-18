@@ -211,7 +211,7 @@ if (isset($_POST['nodename']) && $_POST['nodename']=="earlyaccess") {
         $response = $curl->callCurl();
         if($response['status']=='success'){
             $output['status'] = 'success';
-            $output['message'] = 'We have received your request, you will receive a notification when app is available.'
+            $output['message'] = 'We have received your request, you will receive a notification when app is available.';
         }else{
             $output['status'] = 'error';
             $output['message'] = 'Sorry! try again after some time';
