@@ -2,7 +2,7 @@ var appUrl = 'https://www.groupin.app/ajax-request.php';
 // var appUrl = 'http://localhost/groupinapp/ajax-request.php';
 
 function submit_early_access(formid){
-    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+    var emailPattern = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
     var flag = 1;
     $('#div_' + formid + ' .errors').html('').show();
     var email_address = $('#' + formid + ' #email_address').val();
@@ -21,7 +21,7 @@ function submit_early_access(formid){
         $.ajax({
             url: appUrl,
             type: 'post',
-            data: '&nodename=earlyaccess&email_address=' + email_address,
+            data: '&nodename=earlyaccess&email_address' + email_address,
             success: function (response) {
                 $("#" +formid+ " .btnsubmit").prop("disabled", false);
                 try {
@@ -52,7 +52,7 @@ function submit_early_access(formid){
 function send_contact_us(formid) {
     var mobilePattern= /[0-5]{1}[0-9]{9}/;
     var mobilePatternChar =/[^0-9]/g;
-    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+    var emailPattern = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
     var flag = 1;
     $('#' + formid + ' .errors').html('').show();
     var fullname = $('#' + formid + ' #fullname').val();
@@ -128,7 +128,7 @@ function send_contact_us(formid) {
 function submit_enquiry(formid) {
     var mobilePattern= /[0-5]{1}[0-9]{9}/;
     var mobilePatternChar =/[^0-9]/g;
-    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+    var emailPattern = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
     var flag = 1;
     $('#' + formid + ' .errors').html('').show();
     var enq_full_name = $('#' + formid + ' #enq_full_name').val();
@@ -214,7 +214,8 @@ function submit_enquiry(formid) {
 function submit_job_application(formid) {
     var mobilePattern= /[0-5]{1}[0-9]{9}/;
     var mobilePatternChar =/[^0-9]/g;
-    var emailPattern = /^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+    var emailPattern = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+    var resumeval= /(\.pdf|\.doc)$/i;
     var flag = 1;
     $('#' + formid + ' .errors').html('').show();
     var name = $('#' + formid + ' #name').val();
@@ -264,6 +265,10 @@ function submit_job_application(formid) {
     }
     if (resume == "") {
         $('#error_resume').html('Resume not uploaded');
+        flag = 0;
+    }
+    if(!resumeval.exec(resume)) {
+        $('#error_resume').html('Please upload .pdf or .doc formate');
         flag = 0;
     }
     if (flag == 0) {

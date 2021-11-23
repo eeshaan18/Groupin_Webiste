@@ -1836,6 +1836,7 @@ ul.nav > li > a.active {
     color: #8495a7;
     padding-right: 190px;
     padding-left: 20px;
+    box-shadow:0 0 10px 0 rgba(0, 0, 0, .37);
 }
 .hero-3 .subscribe-form .submit-btn {
     background-color: #36bca1;
@@ -3220,10 +3221,9 @@ footer .widget-content .address-link{
     color: #ddd;
     position: relative;
 }
-footer .widget-content .address-link span{    
+footer .widget-content .address-link {    
     padding-left: 17px;
     display: block;
-    letter-spacing: 0.5px;
 }
 footer .widget-content .address-link::after{
     position: absolute;
@@ -3278,7 +3278,9 @@ footer .widget-content h4{
     color: #fff;
     text-decoration: underline;
 }
-
+.widget-content .widget-links li a.small-text.white:hover{
+text-decoration: none;
+}
 /* Widget Social
 ================*/
 .widget-social {}

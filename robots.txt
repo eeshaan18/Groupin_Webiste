@@ -1,3 +1,4 @@
+Sitemap: https://groupin.app/sitemap.xml/
 User-agent: *
 Disallow: /cgi-bin/
 Disallow: /img/
