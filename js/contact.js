@@ -1,4 +1,4 @@
-var appUrl = 'https://www.groupin.app/ajax-request.php';
+var appUrl = 'https://groupin.app/ajax-request.php';
 // var appUrl = 'http://localhost/groupinapp/ajax-request.php';
 
 function submit_early_access(formid){
