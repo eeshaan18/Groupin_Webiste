@@ -21,7 +21,7 @@ function submit_early_access(formid){
         $.ajax({
             url: appUrl,
             type: 'post',
-            data: '&nodename=earlyaccess&email_address' + email_address,
+            data: '&nodename=earlyaccess&email_address=' + email_address,
             success: function (response) {
                 $("#" +formid+ " .btnsubmit").prop("disabled", false);
                 try {
