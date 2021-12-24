@@ -1,0 +1,20 @@
+{
+  "applinks": {
+      "details": [
+           {
+             "appIDs": [ "Y2M7847V34.com.groupin.app.dev", "Y2M7847V34.com.groupin.app" ],
+             "components": [               
+               {
+                  "/": "/broadcast/*",
+                  "comment": "Matches any URL whose path starts with /broadcast/"
+               },
+               {
+                  "/": "/group/*",
+                  "comment": "Matches any URL whose path starts with /group/"
+               }
+               
+             ]
+           }
+       ]
+   }
+}
