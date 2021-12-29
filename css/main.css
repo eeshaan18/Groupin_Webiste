@@ -3573,6 +3573,11 @@ header form.form-inline::after{
         height: 250px !important;
         margin:auto !important;
     }
+    .team-box .team-img-container{
+        width: 250px !important;
+        height: 250px !important;
+        margin:auto !important;
+    }
     .eco .team-box.sea-green{
         flex-direction:column-reverse;
     }
@@ -3605,8 +3610,8 @@ header form.form-inline::after{
 }
 /* 19-10-2021 End */
 .team-box .team-img-container {
-    width: 150px;
-    height: 150px;
+    width: 190px;
+    height: 190px;
     border: solid 5px #623694;
     border-radius: 100%;
     background: #fff;
@@ -3829,6 +3834,7 @@ header form.form-inline::after{
     background-color: #623694;
     /* 20-09-2021 */
 }
+
 .sea-green .single-staff::before, .sea-green .single-staff img{
     background-color: #36bca1;
 }
@@ -3839,7 +3845,7 @@ header form.form-inline::after{
     background-color: #0099e5;
 }
 .pink .single-staff::before, .pink .single-staff img{
-    background-color: #f42267;
+    background-color: #f42267 !important;
 }
 .yellow .single-staff::before, .yellow .single-staff img{
     background-color: #ffdd00;
@@ -4804,4 +4810,297 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 .navbar-brand:focus, .navbar-brand:hover {
     text-decoration: none;
     color: #623694;
+}
+/* ============================= 29-12-21 ============================= */
+/* Team page managmnt section */
+.team-area .single-item {
+    margin-bottom: 30px;
+  }
+  .management-team .item{
+      height: 100%;
+      background: #ffffff;
+      -moz-box-shadow: 0 0 10px #cccccc;
+      -webkit-box-shadow: 0 0 10px #cccccc;
+      -o-box-shadow: 0 0 10px #cccccc;
+      box-shadow: 0 0 10px #cccccc;
+      position: relative;
+      margin-bottom: 1rem;
+  }
+  .management-team .item::before, .management-team .item::after{
+      position: absolute;
+      content: "";     
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #623694;
+      margin: auto;
+  }
+  .management-team .item::before{
+    width: 100%;
+    height: 2px;
+  }
+  .management-team .item::after{
+    width: 15px;
+    height: 15px;
+    transform: rotate(45deg);
+    bottom: -0.45rem;
+  }
+  .management-team .item.sea-green::before, .management-team .item.sea-green::after{
+    background: #36bca1
+  }
+  .management-team .item.blue::before, .management-team .item.blue::after{
+    background: #0099e5
+}
+.management-team .item.orange::before, .management-team .item.orange::after{
+    background: #f76b1c
+}
+.management-team .item.pink::before, .management-team .item.pink::after{
+      background-color: #f42267;
+}
+.management-team .item.yellow::before, .management-team .item.yellow::after{
+    background: #ffdd00
+}
+ .management-team .item .thumb {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+  }
+  
+ .management-team .item .thumb::after {
+    background: #623694 none repeat scroll 0 0;
+    content: "";
+    height: 100%;
+    left: 0;
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    transition: all 0.35s ease-in-out;
+    -webkit-transition: all 0.35s ease-in-out;
+    -moz-transition: all 0.35s ease-in-out;
+    -ms-transition: all 0.35s ease-in-out;
+    -o-transition: all 0.35s ease-in-out;
+    width: 100%;
+  }
+  .management-team .item.sea-green .thumb::after{
+    background: #36bca1 none repeat scroll 0 0;
+  }
+  .management-team .item.blue .thumb::after{
+    background: #0099e5 none repeat scroll 0 0;
+  }
+  .management-team .item.orange .thumb::after{
+    background: #f76b1c none repeat scroll 0 0;
+  }
+  .management-team .item.pink .thumb::after{
+    background: #f42267 none repeat scroll 0 0;
+  }
+  .management-team .item.yellow .thumb::after{
+    background: #ffdd00 none repeat scroll 0 0;
+  }
+ .management-team .item:hover .thumb::after {
+    opacity: 0.7;
+  }
+  
+ .management-team .item .thumb .overlay {
+    top: -100%;
+    left: 0;
+    padding: 20px;
+    position: absolute;
+    text-align: center;
+    -webkit-transition: all 0.35s ease-in-out;
+    -moz-transition: all 0.35s ease-in-out;
+    -ms-transition: all 0.35s ease-in-out;
+    -o-transition: all 0.35s ease-in-out;
+    transition: all 0.35s ease-in-out;
+    width: 100%;
+    z-index: 1;
+  }
+  
+ .management-team .item:hover .thumb .overlay {
+    top: 50%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+  }
+  
+ .management-team .item .thumb .overlay p {
+    color: #ffffff;
+  }
+  
+ .management-team .item .thumb .overlay h4 {
+    color: #ffffff;
+    display: inline-block;
+    position: relative;
+    text-transform: uppercase;
+  }
+  
+ .management-team .item .thumb img {
+    -webkit-transition: all 0.35s ease-in-out;
+    -moz-transition: all 0.35s ease-in-out;
+    -ms-transition: all 0.35s ease-in-out;
+    -o-transition: all 0.35s ease-in-out;
+    transition: all 0.35s ease-in-out;
+    width: 100%;
+    height: auto;
+  }
+  
+ .management-team .item:hover .thumb img {
+    opacity: 1;
+    transform: scale(1.11) skew(1deg);
+  }
+  
+ .management-team .item .thumb .social li {
+    display: inline-block;
+  }
+/*   
+ .management-team .item .thumb .social li a {
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    border-radius: 50%;
+    color: #ffffff;
+    display: inline-block;
+    height: 40px;
+    line-height: 40px;
+    margin: 0 2px;
+    text-align: center;
+    width: 40px;
+  }
+   */
+ .management-team .info {
+    /* background: #ffffff none repeat scroll 0 0;
+    -moz-box-shadow: 0 0 10px #cccccc;
+    -webkit-box-shadow: 0 0 10px #cccccc;
+    -o-box-shadow: 0 0 10px #cccccc;
+    box-shadow: 0 0 10px #cccccc; */
+    padding: 40px 10px 20px;
+    position: relative;
+    text-align: center;
+    z-index: 9;
+  }
+  
+ .management-team .info .message {
+    height: 50px;
+    line-height: 40px;
+    margin-left: -25px;
+    margin-top: -25px;
+    position: absolute;
+    text-align: center;
+    top: 0;
+    width: 50px;
+  }
+  
+ .management-team .info .message a {
+    background: #fff none repeat scroll 0 0;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    border-radius: 50%;
+    -moz-box-shadow: 0 0 10px #cccccc;
+    -webkit-box-shadow: 0 0 10px #cccccc;
+    -o-box-shadow: 0 0 10px #cccccc;
+    box-shadow: 0 0 10px #cccccc;
+    box-sizing: border-box;
+    color: #623694;
+    display: inline-block;
+    font-size: 20px;
+    height: 50px;
+    line-height: 50px;
+    width: 50px;
+  }
+  .management-team .info .message.blue a {
+    color: #0099e5;
+  }
+  
+  .management-team .info .message.orange a {
+    color: #f76b1c;
+  }
+  
+  .management-team .info .message.sea-green a {
+    color: #36bca1;
+  }
+  
+  .management-team .info .message.pink a {
+    color: #f42267;
+  }
+  .management-team .info .message.yellow a{
+    color: #ffdd00;
+}
+ .management-team .info .message a i {
+    font-weight: 500;
+  }
+  
+ .management-team .info h4 {
+    font-weight: 600;
+    margin-bottom: 0;
+    /* text-transform: capitalize; */
+    font-size: .85rem;
+    line-height: 15px;
+  }
+  
+ .management-team .info span {    
+    color: #ababab;
+    font-family: "Poppins",sans-serif;
+    /* text-transform: uppercase; */
+    font-size: .7rem;
+  }
+  /* .management-team .social li a {
+    background-color: #623694;
+  }
+ .management-team .social li.blue a {
+    background-color: #0099e5;
+  }
+  
+ .management-team .social li.orange a {
+    background-color: #f76b1c;
+  }
+  
+ .management-team .social li.sea-green a {
+    background-color: #36bca1;
+  }
+  
+ .management-team .social li.pink a {
+    background-color: #f42267;
+  }
+  .management-team .social li.yellow a{
+    background-color: #ffdd00;
+} */
+.team-social-icon a {
+    width: 25px;
+    height: 25px;
+    background: #623694;
+    display: block;
+    margin: auto;
+    font-size: .8rem;
+    border-radius: 50%;
+    color: #fff;
+    transform: translateY(50px);
+    opacity: 0;
+}
+.single-staff:hover .team-social-icon a{
+    transform: translateY(0px);
+    opacity: 1;
+}
+.team-social-icon.sea-green a{
+    background-color: #36bca1;
+}
+.team-social-icon.orange a{
+    background-color: #f76b1c;
+}
+.team-social-icon.blue a{
+    background-color: #0099e5;
+}
+.team-social-icon.pink a{
+    background-color: #f42267;
+}
+.team-social-icon.yellow a{
+    background-color: #ffdd00;
+}
+/* @media(min-width:991.50px) and (max-width:1300px){
+    .content-moc {
+        width: 65%;
+    }
+} */
+.team-social-icon {
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: auto;
+    bottom: -0.6rem;
 }

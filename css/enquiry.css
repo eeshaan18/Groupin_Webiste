@@ -135,6 +135,11 @@ html[dir=ltr] .password-group-append{
   color: #fff;
   text-align: center;
   z-index: 10;
+  transition: all .5s;
+}
+.ftco_enquiry_btn:hover{
+  background-image: linear-gradient(to right, #622aa3, #4c217e, #5c289a, #572590, #512387);
+  opacity: 0.9;
 }
 html[dir=ltr] .ftco_enquiry_btn{
   left: 1rem;
