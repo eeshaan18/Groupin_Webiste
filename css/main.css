@@ -4974,17 +4974,34 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
     position: relative;
     text-align: center;
     z-index: 9;
+    transition: all 2s;
   }
   
  .management-team .info .message {
     height: 50px;
     line-height: 40px;
-    margin-left: -25px;
     margin-top: -25px;
     position: absolute;
     text-align: center;
     top: 0;
+    left: 0;
+    right: 0;
     width: 50px;
+    z-index: 10;
+    margin-left: auto;
+    margin-right: auto;
+    transition: all 2s;
+  }
+  .management-team .item:hover .info{
+      position: initial;
+  }
+  .management-team .item:hover .message{
+    top:initial;
+    bottom: 0;
+  width: 50px;
+  z-index: 2;
+  transform: translateY(45%);
+  box-shadow: none;
   }
   
  .management-team .info .message a {
@@ -5004,8 +5021,12 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
     line-height: 50px;
     width: 50px;
   }
+  .management-team .item:hover .message a{
+    border: 2px solid;
+    box-shadow: none;
+  }
   .management-team .info .message.blue a {
-    color: #0099e5;
+    color: #0099e5;   
   }
   
   .management-team .info .message.orange a {
@@ -5103,4 +5124,7 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
     right: 0;
     margin: auto;
     bottom: -0.6rem;
+}
+@media (max-width:575.50px){
+    
 }
