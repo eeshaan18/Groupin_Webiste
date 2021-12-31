@@ -4971,64 +4971,67 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
     -o-box-shadow: 0 0 10px #cccccc;
     box-shadow: 0 0 10px #cccccc; */
     padding: 40px 10px 20px;
-    position: relative;
+    /* position: relative; */
     text-align: center;
     z-index: 9;
     transition: all 2s;
   }
   
  .management-team .info .message {
-    height: 50px;
+    /* height: 50px; */
     line-height: 40px;
     margin-top: -25px;
     position: absolute;
     text-align: center;
-    top: 0;
+    /* top: 0; */
     left: 0;
     right: 0;
-    width: 50px;
+    /* width: 50px; */
     z-index: 10;
     margin-left: auto;
     margin-right: auto;
     transition: all 2s;
+    bottom: -1.45rem;
   }
   .management-team .item:hover .info{
       position: initial;
   }
-  .management-team .item:hover .message{
+  /* .management-team .item:hover .message{
     top:initial;
     bottom: 0;
   width: 50px;
   z-index: 2;
   transform: translateY(45%);
   box-shadow: none;
-  }
+  } */
   
  .management-team .info .message a {
     background: #fff none repeat scroll 0 0;
     -webkit-border-radius: 50%;
     -moz-border-radius: 50%;
     border-radius: 50%;
-    -moz-box-shadow: 0 0 10px #cccccc;
+    /* -moz-box-shadow: 0 0 10px #cccccc;
     -webkit-box-shadow: 0 0 10px #cccccc;
     -o-box-shadow: 0 0 10px #cccccc;
-    box-shadow: 0 0 10px #cccccc;
+    box-shadow: 0 0 10px #cccccc; */
     box-sizing: border-box;
     color: #623694;
     display: inline-block;
     font-size: 20px;
-    height: 50px;
-    line-height: 50px;
-    width: 50px;
-  }
-  .management-team .item:hover .message a{
+    height: 40px;
+    line-height: 40px;
+    width: 40px;
     border: 2px solid;
     box-shadow: none;
   }
-  .management-team .info .message.blue a {
+  /* .management-team .item:hover .message a{
+   
+  } */
+ 
+  
+.management-team .info .message.blue a {
     color: #0099e5;   
   }
-  
   .management-team .info .message.orange a {
     color: #f76b1c;
   }
@@ -5042,6 +5045,32 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
   }
   .management-team .info .message.yellow a{
     color: #ffdd00;
+}
+.management-team .item:hover .message a {
+    color: #fff;   
+    background-color: #623694;
+  }
+.management-team .item:hover .message.blue a {
+    color: #fff;   
+    background-color: #0099e5;
+  }
+  .management-team .item:hover .message.orange a {
+    background-color: #f76b1c;
+    color: #fff; 
+  }
+  
+  .management-team .item:hover .message.sea-green a {
+    background-color: #36bca1;
+    color: #fff; 
+  }
+  
+  .management-team .item:hover .message.pink a {
+    background-color: #f42267;
+    color: #fff; 
+  }
+  .management-team .item:hover .message.yellow a{
+    background-color: #ffdd00;
+    color: #fff; 
 }
  .management-team .info .message a i {
     font-weight: 500;
