@@ -5157,3 +5157,87 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 @media (max-width:575.50px){
     
 }
+/* 20-01-2022 */
+.line-icon {
+    fill: none;
+    stroke: #623694;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 280;
+    stroke-dashoffset: 0;
+    height: 40px;
+  }
+  
+  .stroke-4 {
+    stroke-width: 4;
+  }
+  
+  .stroke-3 {
+    stroke-width: 2;
+  }
+  
+  .stroke-2 {
+    stroke-width: 2;
+  }
+  
+  .stroke-1 {
+    stroke-width: 1;
+  }
+  
+  .svg-fill {
+    fill: #623694;
+  }
+  .calendar.channel-partner-main {
+    background-color: #f9f9f9;
+    padding: 4rem 0;
+}
+.calendar.channel-partner-main .features-pattern.purple-ptr {
+    background-image: url(../img/feature-pattern2.png) !important;
+}
+.calendar.channel-partner-main .features-pattern.orange-ptr {
+    background-image: url(../img/feature-pattern.png) !important;
+}
+.calendar.channel-partner-main .features-pattern.blue-ptr {
+    background-image: url(../img/feature-pattern3.png) !important;
+}
+.calendar.channel-partner-main .features-pattern.pink-ptr {
+    background-image: url(../img/feature-pattern4.png) !important;
+}
+.calendar.channel-partner-main .features-pattern {
+    background-image: url(../img/feature-pattern1.png);
+    opacity: 1;
+    visibility: visible;
+}
+  .calendar.channel-partner-main .features-item.item-2 {
+      background-color: #fff;
+      /* border: 2px solid #f9f9f9; */
+      border-radius: 10px;
+      position: relative;
+      
+  }
+  .calendar.channel-partner-main .features-item.item-2::before{
+      position: absolute;
+      content: "";
+      width: 3px;
+      height: 100%;
+      background-color: #623694;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+  }
+  .calendar.channel-partner-main .features-item.item-2.green::before{
+      background-color: #36bca1;
+  }
+  .calendar.channel-partner-main .features-item.item-2.orange::before{
+    background-color: #f76b1c;
+}
+.calendar.channel-partner-main .features-item.item-2.blue::before{
+    background-color: #0099e5;
+}
+.calendar.channel-partner-main .features-item.item-2.pink::before{
+  background-color: #f42267;
+}
+.calendar.channel-partner-main p{
+    
+}
