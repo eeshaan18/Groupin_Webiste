@@ -253,8 +253,9 @@ $(document).ready(function(){
     });                     
     $('.acc-item h5 a').click(function(e){
         $(this).closest(".acc-item").siblings().removeClass('active-acc');
+        // $(this).closest(".acc-item").siblings().child().removeClass('show');
         $(this).closest(".acc-item").toggleClass('active-acc');
-});        
+}); 
 // $('.active-acc h5 a').click(function(e){
 //     $(this).closest(".acc-item").removeClass('active-acc');
 //         event.stopPropagation();
