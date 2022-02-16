@@ -10,7 +10,7 @@
        
         <title>Help - GroupIN App</title>
         
-		<link rel="shortcut icon" type="image/x-icon" href="https://groupin.app/img/Gin-Final-Logo1.png">
+		<link rel="shortcut icon" type="image/x-icon" href="https://groupin.app/img/Gin-Final-Logo1.png">		
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
 		<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
@@ -24,9 +24,8 @@
         <link rel="stylesheet" href="css/main.css">
         <link rel="stylesheet" href="css/responsive.css">
         <link rel="stylesheet" href="css/enquiry.css">
+        <link rel="stylesheet" href="css/help.css">
         <link rel="stylesheet" href="css/enquiry.css">
-        <script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
-
         <script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
     </head>
     <body data-spy="scroll" data-target="#mainmenu" data-offset="80">
@@ -252,7 +251,366 @@
         <!--/. header-section -->
        
         <div class="header-height"></div>
-        <section id="home" class="hero-section hero-2 d-flex align-items-center bg-dark-purple vh-height">           
+        <section id="home" class="hero-section hero-2 d-flex bg-gray align-items-center">           
+
+            <div class="container pos-rel">
+                <div class="row hero-wrap d-flex align-items-center">
+                  <div class="col-1"></div>
+                    <div class="col-10">
+                        <div class="jumbotron bg-transparent mt-5">
+                            <div class="subscribe-box clearfix">
+                                <div class="subscribe-form-wrap">
+                                    <form action="#" class="subscribe-form">
+                                        <input id="filtersearch" type="text" name="text" class="form-input" placeholder="Search...">
+                                        <button type="button" class="submit-btn anim-btn bg-transparent"><i class="fas fa-search text-purple"></i> <span></span></button>
+                                        <div id="subscribe-result">
+                                            <p class="subscription-success"></p>
+                                            <p class="subscription-error"></p>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-1"></div>
+                </div>                
+            </div>
+        </section>
+        <section class="content-section pos-rel terms-main-cnt help-page-new">
+            <div class="container-fluid p-0">
+                <div class="row m-0 p-0">
+                    <div id="search-text" class="col-12 p-0"> 
+                        <!--================Main Content Section Started =================-->                        
+                        <div class="page-wrapper chiller-theme toggled d-lg-flex bg-gray">
+                        <a id="show-sidebar" class="btn btn-sm btn-dark" href="#">
+                            <i class="fas fa-bars"></i>
+                        </a>                
+                        <nav id="sidebar" class="sidebar-wrapper bg-gray" style="background-color: #f9f9f9;">
+                            <div class="sidebar-content">
+                            <div class="sidebar-brand">
+                                <div id="close-sidebar">
+                                <i class="fas fa-arrow-left"></i>
+                                </div>
+                            </div>
+                            <div class="sidebar-menu">
+                                <div class="subscribe-box clearfix pl-3 pr-3">
+                                    <div class="subscribe-form-wrap">
+                                        <form action="#" class="subscribe-form">
+                                            <input id="filtersearch1" type="text" name="text" class="form-input" placeholder="Search...">
+                                            <button type="button" class="submit-btn anim-btn bg-transparent"><i class="fas fa-search text-purple"></i> <span></span></button>
+                                            <div id="subscribe-result">
+                                                <p class="subscription-success"></p>
+                                                <p class="subscription-error"></p>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                                <ul>
+                                    <li class="search-text-result1 active">
+                                        <a data-scroll href="#how-to-install">
+                                            <i class="fas fa-download"></i>
+                                            <span>How to install GroupIN App?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-create-new-user">
+                                            <i class="fas fa-user-plus"></i>
+                                            <span>How to create New users?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-setup-profile">
+                                            <i class="fas fa-user-cog"></i>
+                                            <span>How to set up your GroupIN profile</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-login">
+                                            <i class="fas fa-sign-in-alt"></i>
+                                            <span>How to Login?</span>
+                                        </a>
+                                    </li>                                    
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-create-group">
+                                            <i class="fas fa-users-cog"></i>
+                                            <span>How to create a Group?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-create-broadcast">
+                                            <i class="fas fa-broadcast-tower"></i>
+                                            <span>How to create Broadcast?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-chat-in-group">
+                                            <i class="fas fa-comments"></i>
+                                            <span>How to chat in groups?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-send-attachments">
+                                            <i class="fas fa-paperclip"></i>
+                                            <span>How to send Attachments</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#actions-on-admin">
+                                            <i class="fas fa-tools"></i>
+                                            <span>How to make Admin, Block & Remove?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-delete-group">
+                                            <i class="fas fa-trash-alt"></i>
+                                            <span>How to delete a group?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-edit-profile">
+                                            <i class="fas fa-user-edit"></i>
+                                            <span>How to edit profile?</span>
+                                        </a>
+                                    </li>
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-send-feedback">
+                                            <i class="fas fa-paper-plane"></i>
+                                            <span>How to send feedback?</span>
+                                        </a>
+                                    </li> 
+                                    <li class="search-text-result1">
+                                        <a data-scroll href="#how-to-logout">
+                                            <i class="fas fa-sign-out-alt"></i>
+                                            <span>How to logout?</span>
+                                        </a>
+                                    </li>                                   
+                                </ul>
+                            </div>
+                            </div>                     
+                        </nav>                
+                        <main class="help-page-content bg-white">
+                            <div class="container-fluid">
+                            <div class="row align-items-center">
+                                <div class="col-12 col-xl-8">
+                                    <div class="help-main-cnt">                                                
+                                        <div class="search-text-result">
+                                            <div class="p-1" id="how-to-install">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to install GroupIN App?</h2> 
+                                                <ul class="search-text-result content-list green mb-20  text-justify">
+                                                    <li>Install the app from the Play Store (Android).</li>
+                                                    <li>Launch the app and approve the requested permissions.</li>
+                                                    <li>Enter your phone number and tap submit.</li>
+                                                    <li>Enter the verification code received via SMS (GroupIN may do this automatically).</li>
+                                                    <li>Import existing contacts into the app (optional).</li>
+                                                </ul>                                               
+                                            </div>
+                                            <div class="p-1" id="how-create-new-user">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to create New users in GroupIN?</h2>                                                
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Open the GroupIN app on your phone.</li>
+                                                    <li>Tap Agree and Continue.</li>
+                                                    <li>Enter your phone number.</li>
+                                                    <li>Tap submits.</li>
+                                                    <li>Enter the verification code.</li>
+                                                    <li>Tap verify.</li>
+                                                    <li>Enter personal details.</li>
+                                                </ul>
+                                                <p><strong>Username &gt; Email &gt; Facebook URL &gt; Twitter URL &gt; Instagram URL &gt; LinkedIn URL &gt; select State &gt; Select City &gt; Write about you &gt; click tick mark on top Right.</strong></p>
+                                            </div>
+                                            <div class="p-1" id="how-to-setup-profile">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to set up your GroupIN profile</h2>
+                                                <p>Before you start chatting, there is one more step you may want to take. Creating a profile will help your contacts know who you are, even if they don’t have your number saved in their contacts. You can add a picture, name, and Description.</p>
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Tap the user profile of the app or tap Settings.</li>
+                                                    <li>Tap on edit option at the top of the screen right side this is very useful for edit all the fields at a single tap.</li>
+                                                    <li>To change your picture, tap the camera icon and select a photo.</li>
+                                                    <li>To change your name, tap the Name enter your Name.</li>
+                                                    <li>Enter or adjust your Description by tapping the About.</li>
+                                                    <li>You can also change your social media profile links Facebook, Twitter, Instagram and LinkedIn from this screen, and the process is the same as when you first set up your account.</li>
+                                                </ul>  
+                                            </div>
+                                            <div class="p-1" id="how-to-login">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to login?</h2> 
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Open GroupIN application.</li>
+                                                    <li>Tap accept and continue for (T&C, privacy policy).</li>
+                                                    <li>Select country code.</li>
+                                                    <li>Enter phone number.</li>
+                                                    <li>Click submit.</li>
+                                                    <li>GroupIN will send you an OTP to your registered mobile number.</li>
+                                                    <li>Enter OTP.</li>
+                                                    <li>Click on verify.</li>
+                                                </ul>  
+                                                <p><strong>Open groupIN app &gt; select country code &gt; enter mobile number &gt; click submit &gt; enter OTP &gt; click verify.</strong></p>                                                                                      
+                                            </div>                                             
+                                            <div class="p-1" id="how-to-create-group">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to create a group? </h2> 
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Open GroupIN &gt; Tap on add floating button on groups module &gt; select contacts &gt; Click on arrow icon button &gt; set profile picture &gt; type group details.</li>
+                                                    <li>Search for or select contacts to add to the group. Then, tap the arrow icon.</li>
+                                                    <li>Enter a group name. This will be the name of the group that all participants will see.</li>
+                                                    <li>The subject limit is 35 characters.</li>
+                                                    <li>You can tap <strong>Emoji</strong> to add emoji to your subject.</li>
+                                                    <li>You can add a group icon by tapping the Camera icon. You can choose to use your <strong>Camera</strong>, <strong>Gallery</strong> Once set, the icon will appear next to the group in the <strong>CHATS</strong> tab.</li>
+                                                    <li>Now click on the <strong>CREATE GROUP</strong> button.</li>
+                                                </ul> 
+                                                <p><strong>Open GroupIN app &gt; click add group button &gt; click on buy a plane &gt; select contacts &gt; add group avatar &gt; enter group name &gt; enter group description &gt; select category &gt; select country &gt; click create group button.</strong></p>                                              
+                                            </div>
+                                            <div class="p-1" id="how-to-create-broadcast">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to create a broadcast?</h2> 
+                                                <div class="mb-3">
+                                                    <p>With the broadcast list feature, you can send a message to several of your contacts at once. Broadcast lists are saved lists of message recipients that you can repeatedly send broadcast messages to without having to select them each time.</p>                                               
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Click broadcast module.</li>
+                                                        <li>Click add broadcast toggle button.</li>
+                                                        <li>Add broadcast avatar.</li>
+                                                        <li>Enter broadcast Chenele’s name.</li>
+                                                        <li>Enter the broadcast description.</li>
+                                                        <li>Click create broadcast button.</li>
+                                                        <li>Now share your broadcast link or QR Code via WhatsApp or telegram etc.</li>
+                                                    </ul>
+                                                    <p><strong>Click add broadcast toggle button &gt; Add Chenele avatar &gt; enter broadcast name &gt; enter description &gt; click create broadcast button</strong></p>
+                                                </div>
+                                                <div class="">
+                                                    <h3>Broadcast</h3>
+                                                    <ul class="search-text-result content-list orange mb-20 text-justify">
+                                                        <li>If users join the Broadcast with the help of a broadcast invitation link or directly join with QR code scan.</li>
+                                                        <li>Tap the QR code and scan Broadcast QR code.</li>
+                                                        <li>Two types of Channels are there Public and Private</li>
+                                                        <li>Public Channels can be found in search anyone can join them.</li>
+                                                        <li>Private Channels can only be joined via an invite link.</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="p-1" id="how-to-chat-in-group">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to chat on groups</h2>    
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Open GroupIN app.</li>
+                                                    <li>Tap into one group.</li>
+                                                    <li>Click on input text msg box.</li>
+                                                    <li>Tap on the message box to enter text. You can message anyone personally or in a group.</li>
+                                                    <li>It is advised to maintain professionalism, for official things.</li>
+                                                </ul>                                            
+                                            </div>
+                                            <div class="p-1" id="how-to-send-attachments">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to send Attachments</h2>
+                                                <div class="mb-3">
+                                                    <h3>How to send photos:</h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open an individual or group chat.</li>
+                                                        <li>Tap Attach. Then, tap photos to select a photo from your phone. Camera to take a picture with your camera.</li>
+                                                        <li>You can also add captions to photos and videos. Swipe between photos to add captions to each one.</li>
+                                                        <li>Tap Send photos.</li>
+                                                    </ul>
+                                                </div> 
+                                                <div class="mb-3">
+                                                    <h3>How to send videos:</h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open an individual or group chat.</li>
+                                                        <li>Tap Attach. Then, tap videos to select a video from your phone. You can also add captions to videos. Swipe between photos to add captions to each one.</li>
+                                                        <li>Tap Send videos.</li>
+                                                    </ul>
+                                                </div>  
+                                                <div class="mb-3">
+                                                    <h3>How to send location: </h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open an individual or group chat.</li>
+                                                        <li>Tap Attach. Then, tap location to select a location from your current location. You can also add captions to location.</li>
+                                                        <li>Tap Send location.</li>
+                                                    </ul>
+                                                </div>
+                                                <div class="mb-3">
+                                                    <h3>How to send document: </h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open an individual or group chat.</li>
+                                                        <li>Tap Attach. Then, tap the document to select a document from your phone storage you can also add captions to document.</li>
+                                                        <li>Tap Send document.</li>
+                                                    </ul>
+                                                </div>
+                                                <div class="">
+                                                    <h3>How to send audio: </h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open an individual or group chat.</li>
+                                                        <li>Tap Attach. Then, tap the audio to select an audio from your phone storage you can also add captions to audio.</li>
+                                                        <li>Tap Send audio.</li>
+                                                    </ul>
+                                                </div>                                         
+                                            </div>
+                                            <div class="p-1" id="actions-on-admin">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to make as Admin, Block & Remove in group.</h2>  
+                                                <div class="mb-3">
+                                                    <h3>Make as Admin: </h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open the GroupIN group chat, then tap the group subject. Alternatively, tap and hold the group in the CHATS tab. Then, tap More options &gt; Group info &gt; tap active members view all &gt; tap on member &gt; tap <strong>Make as admin.</strong></li>
+                                                        <li>Tap the participant you want to make an admin.</li>
+                                                        <li>Tap Make group admin.</li>
+                                                    </ul>
+                                                </div>
+                                                <div class="mb-3">
+                                                    <h3>Block member: </h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open the GroupIN group chat, then tap the group subject. Alternatively, tap and hold the group in the CHATS tab. Then, tap More options &gt; Group info &gt; tap active members view all &gt; tap on member &gt; tap on <strong>Block</strong></li>
+                                                        <li>Tap the participant you want to block.</li>
+                                                        <li>Tap block.</li>
+                                                    </ul>
+                                                </div>
+                                                <div class="">
+                                                    <h3>Remove member: </h3>    
+                                                    <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                        <li>Open the GroupIN group chat, then tap the group subject. Alternatively, tap and hold the group in the CHATS tab. Then, tap More options &gt; Group info &gt; tap active members view all &gt; tap on member &gt; tap on <strong>Remove</strong></li>
+                                                        <li>Tap the participant you want to Remove.</li>
+                                                        <li>Tap remove.</li>
+                                                    </ul>
+                                                </div>                                              
+                                            </div>
+                                            <div class="p-1" id="how-to-delete-group">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple"></h2>                                                
+                                            </div>
+                                            <div class="p-1" id="how-to-edit-profile">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to edit profile:</h2>  
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Open GroupIN app.</li>
+                                                    <li>Press Options &gt; Settings &gt; Profile.</li>
+                                                    <li>Select Profile photo.</li>
+                                                    <li>If you Have a profile photo: Press MORE. You can choose to View your photo, Edit to take a new photo with your Camera or choose a photo from your Gallery, or Remove your photo. Don't have a profile photo: Press ADD. click top right tick mark.</li>
+                                                    <li>Hear we can edit all the details of account holder.</li>
+                                                </ul>                                              
+                                            </div>
+                                            <div class="p-1" id="how-to-send-feedback">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to send feedback:</h2>  
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Open groupin app.</li>
+                                                    <li>Press Options &gt; Settings &gt; feedback</li>
+                                                    <li>Press rate your experience in emojis./li>
+                                                    <li>Tell us what can be improved in the field.</li>
+                                                    <li>You can give attachments like videos, images, captured photos.</li>
+                                                    <li>Click on the post button.</li>
+                                                </ul>                                              
+                                            </div>   
+                                            <div class="p-1" id="how-to-logout">
+                                                <h2 class="search-text-result mt-5 mb-2 text-purple">How to logout:</h2>
+                                                <ul class="search-text-result content-list orange mb-20  text-justify">
+                                                    <li>Open GroupIN app.</li>
+                                                    <li>Go to settings.</li>
+                                                    <li>Click on logout.</li>
+                                                    <li>Click Ok on the popup.</li>
+                                                </ul>                                                
+                                            </div>                                                                                      
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            </div>              
+                        </main>
+                        </div>
+                    <!--================Main Content Section Ended =================-->
+                        <!-- page-wrapper -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- <section id="home" class="hero-section hero-2 d-flex align-items-center bg-dark-purple vh-height">           
             <div class="container pos-rel">
                 <div class="row hero-wrap d-flex align-items-center">
                     <div class="col-lg-6 sm-padding">
@@ -266,7 +624,7 @@
                     </div>
                 </div>
             </div>
-        </section>       
+        </section>        -->
         <footer class="widget-section">
             <div class="container">
                 <div class="row padding" style="padding-bottom: 0px;">
@@ -434,7 +792,101 @@
             <script src="https://cdn.boomcdn.com/libs/wow-js/1.3.0/wow.min.js"></script> 
             <script src="https://cdnjs.cloudflare.com/ajax/libs/venobox/1.8.9/venobox.min.js"></script>
             <script src="js/main.js"></script>
+            <script src="js/term-pages.js"></script>
             <script src="js/contact.js"></script>
             <script src="js/enquiry.js"></script>
+            <script>
+                // Code goes here
+            
+            $(document).ready(function(){
+            $('input#filtersearch').bind('keyup change', function () {
+            if ($(this).val().trim().length !== 0) {
+            
+                $('#search-text .search-text-result').show().hide().each(function () {
+                    if ($(this).is(':icontains(' + $('input#filtersearch').val() + ')')){
+                        $(".ripple").addClass("d-flex").delay(1000).queue(function(next){
+                        $(this).removeClass("d-flex");
+                        next();
+                        }); 
+                        // $(".ripple").addClass("d-block");
+                        $(this).show(500);
+                      }
+                });    
+            }
+            else {
+                $('#search-text .search-text-result').show().hide().each(function () {
+                    $(this).show();
+                });
+            }
+            });
+            
+            $.expr[':'].icontains = function (obj, index, meta, stack) {
+            return (obj.textContent || obj.innerText || jQuery(obj).text() || '').toLowerCase().indexOf(meta[3].toLowerCase()) >= 0;
+            };
+            });
+            
+            </script> 
+            <script>
+                // Code goes here
+            
+            $(document).ready(function(){
+            $('input#filtersearch1').bind('keyup change', function () {
+            if ($(this).val().trim().length !== 0) {
+            
+                $('#search-text .search-text-result1').show().hide().each(function () {
+                    if ($(this).is(':icontains(' + $('input#filtersearch1').val() + ')')){
+                        $(".ripple").addClass("d-flex").delay(1000).queue(function(next){
+                        $(this).removeClass("d-flex");
+                        next();
+                        }); 
+                        // $(".ripple").addClass("d-block");
+                        $(this).show(500);
+                      }
+                });    
+            }
+            else {
+                $('#search-text .search-text-result1').show().hide().each(function () {
+                    $(this).show();
+                });
+            }
+            });
+            
+            $.expr[':'].icontains = function (obj, index, meta, stack) {
+            return (obj.textContent || obj.innerText || jQuery(obj).text() || '').toLowerCase().indexOf(meta[3].toLowerCase()) >= 0;
+            };
+            });
+            
+            </script> 
+            <script>
+                       $(document).ready(function(){
+                        $(".sidebar-dropdown > a").click(function() {
+            $(".sidebar-submenu").slideUp(200);
+            if (
+              $(this)
+                .parent()
+                .hasClass("active")
+            ) {
+              $(".sidebar-dropdown").removeClass("active");
+              $(this)
+                .parent()
+                .removeClass("active");
+            } else {
+              $(".sidebar-dropdown").removeClass("active");
+              $(this)
+                .next(".sidebar-submenu")
+                .slideDown(200);
+              $(this)
+                .parent()
+                .addClass("active");
+            }
+            });
+            $("#close-sidebar").click(function() {
+            $(".page-wrapper").removeClass("toggled");
+            });
+            $("#show-sidebar").click(function() {
+            $(".page-wrapper").addClass("toggled");
+            });
+            });
+            </script>
     </body>
 </html>

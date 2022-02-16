@@ -3921,6 +3921,10 @@ header form.form-inline::after{
 .screenshot-carousel{
     border-bottom: 1px solid #cecece;
 }
+.screenshot-carousel .owl-carousel .owl-item img{
+    margin: auto;
+    width: 90%;
+}
 .content-section .content-info, .content-info{
     border-bottom: 1px solid #cecece;
     margin-top: 8%;
@@ -5362,4 +5366,8 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 }
 .faqs-tab-cnt .active-acc .card-body ul li a{
     color: #623694;
+}
+.index-page .content-moc {
+    width: 65%;
+    margin: auto;
 }

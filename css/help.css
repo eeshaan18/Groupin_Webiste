@@ -66,23 +66,23 @@ body {
 } */
 .sidebar-wrapper .sidebar-menu ul li:nth-child(2) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(7) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(12) a i{
-  color: #36bca1 ;
+  color: #f76b1c ;
 }
 .sidebar-wrapper .sidebar-menu ul li:nth-child(3) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(8) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(13) a i{
-  color: #f76b1c ;
+  color: #36bca1;
 }
 .sidebar-wrapper .sidebar-menu ul li:nth-child(4) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(9) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(14) a i{
-  color: #0099e5 ;
+  color: #ff4c4c;
 }
 .sidebar-wrapper .sidebar-menu ul li:nth-child(5) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(10) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(15) a i{
-  color: #ff4c4c ;
+  color: #0099e5;
 }
 .sidebar-wrapper .sidebar-menu ul li:nth-child(6) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(11) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(16) a i{
-  color: #ffdd00 ;
+  color: #f42267 ;
 }
 /* 14-09-2021 */
 /*----------------page-wrapper----------------*/
@@ -634,7 +634,15 @@ ul.content-list.search-text-result li::before {
     left: 1%;
     padding: 0 0px 0px 10px;
 }
-
+.help-page-new ul.content-list.search-text-result{
+  padding-inline-start: 30px;
+  margin-left: 0;
+}
+.help-page-new ul.content-list.search-text-result li::before{
+  content: "\f3a5" !important;
+  left: 3%;
+  /* transform: rotate(45deg); */
+}
 /* 07-10-2021 Terms all Pages */
 .terms-section.hero-section.hero-2{
   background-color: #fff;
