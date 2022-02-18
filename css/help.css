@@ -66,15 +66,15 @@ body {
 } */
 .sidebar-wrapper .sidebar-menu ul li:nth-child(2) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(7) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(12) a i{
-  color: #f76b1c ;
+  color: #36bca1;
 }
 .sidebar-wrapper .sidebar-menu ul li:nth-child(3) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(8) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(13) a i{
-  color: #36bca1;
+  color: #f76b1c ;
 }
 .sidebar-wrapper .sidebar-menu ul li:nth-child(4) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(9) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(14) a i{
-  color: #ff4c4c;
+  color: #558b2f;
 }
 .sidebar-wrapper .sidebar-menu ul li:nth-child(5) a i, .sidebar-wrapper .sidebar-menu ul li:nth-child(10) a i,
 .sidebar-wrapper .sidebar-menu ul li:nth-child(15) a i{
@@ -691,4 +691,13 @@ ul.content-list.search-text-result li::before {
   .sidebar-wrapper .sidebar-menu ul li a{
     font-size: 13px;
   }
+}
+
+ul.content-list.search-text-result li .guide-img{
+  width: 50%;
+  height: auto;
+  margin: 1rem 0;
+  display: block;
+  background: #f9f9f9;
+  padding: 0.5rem;
 }
