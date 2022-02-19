@@ -541,6 +541,9 @@ body {
     width: 100% !important;
     height: 325px;
 }
+.help-page-new .page-wrapper.toggled .sidebar-wrapper{
+  display: none;
+}
 .sidebar-wrapper{
   height: 0;
 }
@@ -700,4 +703,14 @@ ul.content-list.search-text-result li .guide-img{
   display: block;
   background: #f9f9f9;
   padding: 0.5rem;
+}
+@media(max-width: 450px){
+.help-page-new ul.content-list.search-text-result li {
+  width: 100% !important;
+  padding-left: 0% !important;
+}
+.help-page-new ul.content-list.search-text-result li::before{
+  font-size: 0.8rem;
+  left: 4.5%;
+}
 }
