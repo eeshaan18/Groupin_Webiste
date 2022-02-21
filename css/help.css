@@ -267,6 +267,7 @@ body {
   position: absolute;
   top: 10%;
   left: 5%;
+  font-weight: 900 !important;
 }
 @media (max-width: 992px){
   .sidebar-wrapper .sidebar-menu ul li a i {
@@ -508,6 +509,7 @@ body {
 }
 .sidebar-wrapper .sidebar-menu ul li.active a i, .sidebar-wrapper .sidebar-menu ul li.active a {
     color: #623694 !important;
+    font-weight: 600;
 }
 /* 15-09-2021 */
 .chiller-theme .sidebar-wrapper .sidebar-menu ul li a i,
@@ -703,6 +705,7 @@ ul.content-list.search-text-result li .guide-img{
   display: block;
   background: #f9f9f9;
   padding: 0.5rem;
+  border: 1px solid #623694;
 }
 @media(max-width: 450px){
 .help-page-new ul.content-list.search-text-result li {

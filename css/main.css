@@ -716,6 +716,7 @@ a, a:hover, .overlay, img, .form-control, .form-control:hover, button {
     left: -120px;
     top: 50%;
     transform: translateY(-50%);
+    z-index: -1;
 }
 .right-pattern {
     background-image: url(../img/right-pattern.png);
