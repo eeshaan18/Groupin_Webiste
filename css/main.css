@@ -1608,19 +1608,31 @@ ul.nav > li > a.active {
     font-size: 12px;
     margin: 0;
 }
+.header-right .menu-btn.menu-btn1{
+    background-color: #fff;
+    color: #623694!important;
+    border: 1px solid #623694;
+}
 .header-right .menu-btn:hover{
     color: #fff;
 }
 .header-right .menu-btn.orange {
     background-color: #ff9933;
 }
+
 .header-right .menu-btn.green {
     background-color: #36bca1;
 }
 .header-right .anim-btn span{
     background-color: rgba(255,255,255,0.2);
 }
-
+.header-right .menu-btn.menu-btn1:hover{
+    color: #fff!important;
+    border: 1px solid transparent;
+}
+.header-right .anim-btn.menu-btn1 span{
+background-color: #623694;
+}
 /* ==========================================================================
    Hero Section
    ========================================================================== */
@@ -5371,4 +5383,18 @@ iframe.goog-te-menu-frame.skiptranslate .goog-te-menu2 {
 .index-page .content-moc {
     width: 65%;
     margin: auto;
+}
+.support-new{
+    /* background-color: #36bca1; */
+}
+.small-text1{
+    font-size: 0.7rem;
+    color: #a1a1a1;
+    font-weight: 200;
+}
+.box-support {
+    box-shadow: 0 0 10px 0 #eeeeee;
+    padding: 2rem;
+    border-radius: 25px;
+    height: 100%;
 }
