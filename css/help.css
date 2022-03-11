@@ -614,12 +614,12 @@ body {
   animation-delay: 0.4s;
   background: #36bca1;
 }
-ul.content-list.search-text-result {
+ul.content-list {
     list-style-type: none;
     margin-left: 1rem;
 }
 
-ul.content-list.search-text-result li {
+ul.content-list li {
   margin-bottom: 12px;
   line-height: 25px;
   padding-left: 2%;
@@ -629,7 +629,7 @@ ul.content-list.search-text-result li {
   color: #8998a9;
 }
 
-ul.content-list.search-text-result li::before {
+ul.content-list li::before {
   color: #36bca1;
     font-size: 1rem;
     font-family: "Font Awesome 5 Free";
@@ -639,11 +639,11 @@ ul.content-list.search-text-result li::before {
     left: 1%;
     padding: 0 0px 0px 10px;
 }
-.help-page-new ul.content-list.search-text-result{
+.help-page-new ul.content-list{
   padding-inline-start: 30px;
   margin-left: 0;
 }
-.help-page-new ul.content-list.search-text-result li::before{
+.help-page-new ul.content-list li::before{
   content: "\f3a5" !important;
   left: 3%;
   /* transform: rotate(45deg); */
@@ -681,16 +681,16 @@ ul.content-list.search-text-result li::before {
   width: 33%;
   padding: 1% 0;
 }
-.terms-main-cnt ul.content-list.search-text-result li::before{
+.terms-main-cnt ul.content-list li::before{
   content: "\f0a4";
 }
-.terms-main-cnt ul.content-list.search-text-result>li ul li::before {
+.terms-main-cnt ul.content-list>li ul li::before {
   left: 3%;
   font-size: 10px;
   color: #f76b1c;
 }
 @media (max-width:767px){
-  ul.content-list.search-text-result li{
+  ul.content-list li{
     font-size: 12px;
   }
   .sidebar-wrapper .sidebar-menu ul li a{
@@ -698,7 +698,7 @@ ul.content-list.search-text-result li::before {
   }
 }
 
-ul.content-list.search-text-result li .guide-img{
+ul.content-list li .guide-img{
   width: 50%;
   height: auto;
   margin: 1rem 0;
@@ -708,11 +708,11 @@ ul.content-list.search-text-result li .guide-img{
   border: 1px solid #623694;
 }
 @media(max-width: 450px){
-.help-page-new ul.content-list.search-text-result li {
+.help-page-new ul.content-list li {
   width: 100% !important;
   padding-left: 0% !important;
 }
-.help-page-new ul.content-list.search-text-result li::before{
+.help-page-new ul.content-list li::before{
   font-size: 0.8rem;
   left: 4.5%;
 }
