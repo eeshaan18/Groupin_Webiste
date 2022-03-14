@@ -267,6 +267,9 @@ input[type=file]::file-selector-button:hover {
   padding: 193px 260px;
   background-position: top center;
   }
+  .job-application-banner{
+      display: none !important;
+  }
 }
 @media (min-width: 501px) and (max-width: 700px){
 .careers-background {
