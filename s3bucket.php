@@ -12,8 +12,8 @@ use Aws\Exception\AwsException;
 
 class S3bucket {
     private $bucketName = 'groupin-partners';
-    private $IAM_KEY = 'AKIAXHYGFD7CJNQGNPG5';
-    private $IAM_SECRET = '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';
+    private $IAM_KEY = 'AKIAXHYGFD7CPL6SKLHY';
+    private $IAM_SECRET = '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';
     private $ARN_REGION = 'ap-south-1';
     //private $s3BasePath = 'https://s3.us-east-2.amazonaws.com/';
     private $s3 = NULL;

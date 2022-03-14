@@ -146,7 +146,7 @@ if (isset($_POST['nodename']) && $_POST['nodename']=="careers") {
         echo json_encode($output, JSON_UNESCAPED_SLASHES);
     }else{
         $s3Bucket = new S3bucket(); 
-        $keyName = $s3Bucket->getBucketName() . '/resumes/' . preg_replace('/[^a-zA-Z0-9_.:-]/', '',  microtime()) . '_' . preg_replace('/[^a-zA-Z0-9_.:-]/', '', $_FILES['resume']['name']);
+        $keyName =   'resumes/' . preg_replace('/[^a-zA-Z0-9_.:-]/', '',  microtime()) . '_' . preg_replace('/[^a-zA-Z0-9_.:-]/', '', $_FILES['resume']['name']);
         $bucketOptions = array(
             'keyName' => $keyName,
             'file' => $_FILES['resume']['tmp_name']

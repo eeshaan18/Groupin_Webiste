@@ -1,5 +1,5 @@
 var appUrl = 'https://groupin.app/ajax-request.php';
-// var appUrl = 'http://localhost/groupinapp/ajax-request.php';
+//var appUrl = 'http://localhost:8012/groupin_website/ajax-request.php';
 
 function submit_early_access(formid){
     var emailPattern = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
