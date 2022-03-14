@@ -42,16 +42,59 @@ class S3bucket {
     public function getBucketName() {
         return $this->bucketName;
     }
+    
+    public function getContentType($fileName){
+        $mimeType = "";
+        $ext = strtolower(pathinfo($fileName, PATHINFO_EXTENSION));
+        switch ($ext) {
+            case 'pdf':
+                $mimeType = 'application/pdf';
+                break;
+           case 'doc':
+                $mimeType = 'application/msword';
+                break;
+            case 'docx':
+                $mimeType = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+                break;
+            case 'zip':
+                $mimeType = 'application/zip';
+                break;
+            case 'jpg':
+            case 'jpeg':
+            case 'jpe':
+                $mimeType = 'image/jpeg';
+                break;
+            case 'png':
+                $mimeType = 'image/png';
+                break;
+            case 'gif':
+                $mimeType = 'image/gif';
+                break;
+            case 'svg':
+                $mimeType = 'image/svg+xml';
+                break;
+            case 'ico':
+                $mimeType = 'image/x-icon';
+                break;
+            default:
+                break;
+        }
+        return $mimeType;
+    }
 
     public function upload($options) {
         $this->s3->registerStreamWrapper();
         $return['status'] = NULL;
         try {
+            $mimeType = $this->getContentType($options ['keyName']);
             $result = $this->s3->putObject(array(
                 'Bucket' => $this->bucketName,
                 'Key' => $options ['keyName'],
                 'SourceFile' => $options ['file'],
-                'StorageClass' => 'REDUCED_REDUNDANCY'
+                'StorageClass' => 'REDUCED_REDUNDANCY',
+                'ResponseContentLanguage' => 'en-US',
+                'ContentType' => $mimeType,
+                'ACL'    => 'public-read'
                     ));
             $return['status'] = "Ok";
             $return['url'] = $result['ObjectURL'] . PHP_EOL;

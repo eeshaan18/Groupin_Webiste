@@ -215,7 +215,7 @@ function submit_job_application(formid) {
     var mobilePattern= /[0-5]{1}[0-9]{9}/;
     var mobilePatternChar =/[^0-9]/g;
     var emailPattern = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
-    var resumeval= /(\.pdf|\.doc)$/i;
+    var resumeval= /(\.pdf|\.doc|\.docx)$/i;
     var flag = 1;
     $('#' + formid + ' .errors').html('').show();
     var name = $('#' + formid + ' #name').val();
