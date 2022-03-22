@@ -1,14 +1,13 @@
 Options +SymLinksIfOwnerMatch 
+<IfModule mod_rewrite.c>
 RewriteEngine On
-
-RewriteRule ^/?group/([^/d]+)/?$ https://groupin.app/group.html [R=301,L]
-RewriteRule ^/?broadcast/([^/d]+)/?$ https://groupin.app/broadcast.html [R=301,L]
 
 RewriteBase /
 RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
 RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
 
+</IfModule>
 ErrorDocument 404 /404.html
 
 # ----------------------------------------------------------------------
