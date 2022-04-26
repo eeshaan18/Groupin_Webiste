@@ -23,11 +23,28 @@
     .faq-shape {
         left: -140px;
     }
+    .future-curveline {
+  margin-top: 140px;
+}
+    .video-cover {
+    padding: 16px 56px 0px;
+    width: 446px;
+    min-height: 253px;
+    background-size: 446px 232px;}
 }
 @media (max-width: 1024px) {
     .faq-shape {
         left: -150px;
     }
+    .video-cover {
+    padding: 16px 56px 0px;
+    width: 446px;
+    min-height: 253px;
+    background-size: 446px 232px;}
+    .software_service_tab .nav-item .nav-link{line-height: 50px;}
+    .tab_img{margin-top: 30px;}
+    .tab_img img {width: 80%;margin: 0px 0%;}
+   
 }
 
 /* ---- Start of max-width 992px CSS ---- */
@@ -85,6 +102,11 @@
     .content-moc {
         width: 90%;
     }
+    .video-cover {
+    padding: 16px 56px 0px;
+    width: 446px;
+    min-height: 253px;
+    background-size: 446px 232px;}
     
     .blue-shape,
     .yellow-shape,
@@ -123,7 +145,20 @@
 	
 }
 /* ---- End of min-width 480px and max-width 768px CSS ---- */
+@media only screen and (max-width:768px){
+.fuatures-flowitems {width: 100%;margin-bottom: 40px;}
+.fuatures-flowtask {width: 100%;margin-top: 0px;margin-bottom: 40px;}
+.futurenilldesk{display: none;}
+.future-curveline {display: none;}
+.carousel-video {margin: 0px 0%;}
+.video-cover {padding: 20px 62px 0px;width: 504px;min-height: 274px;background-size: 502px 264px;}
+.features-item {  border-bottom: 1px solid #cecece;}
+.hero-wrap{ border-bottom: 1px solid #cecece;}
+.hero-content {margin-bottom: 14px;}
+.tab_img {margin-bottom: 34px;border-bottom: 1px solid #cecece;}
+.product-video iframe {width: 100%;height: 286px;margin: 0px 0%;}
 
+}
 
 /* ---- Start of max-width 767px CSS ---- */
 @media all and (max-width: 767px) {
@@ -258,8 +293,18 @@
 .features-item{
     -webkit-box-shadow: 0px 0px 100px 0px rgba(64, 1, 4, 0.1), 0px -6px 0px 0px rgba(248, 99, 107, 0.004);
     box-shadow: 0px 0px 100px 0px rgba(64, 1, 4, 0.1), 0px -6px 0px 0px rgba(248, 99, 107, 0.004);
-    transition: all 0.2s ease-in-out;
-}
+    transition: all 0.2s ease-in-out;}
+.fuatures-flowitems {width: 100%;}
+.fuatures-flowtask {width: 100%;margin-top: 0px;}
+.futurenilldesk{display: none;}
+.future-curveline {display: none;}
+.carousel-video {margin: 0px 0%;}
+.video-cover {padding: 20px 62px 0px;width: 504px;min-height: 274px;background-size: 502px 264px;}
+.features-item {  border-bottom: 1px solid #cecece;}
+.hero-wrap{ border-bottom: 1px solid #cecece;}
+.hero-content {margin-bottom: 14px;}
+.tab_img {margin-bottom: 34px;border-bottom: 1px solid #cecece;}
+.product-video iframe {width: 100%;height: 286px;margin: 0px 0%;}
 /* 08-10-2021 */
 }
 /* ---- End of max-width 767px CSS ---- */
@@ -294,16 +339,22 @@
 
 /* ---- Start of max-width 420px CSS ---- */
 @media all and (max-width: 420px) {
-    
+.video-cover {padding: 14px 42px 0px;width: 330px;min-height: 174px;
+  background-size: 330px 172px;}
+.tab-content .tab_img {padding-left: 48px;} 
+.product-video iframe {height: 190px;margin: 10px 0%;}     
 }
 /* ---- End of max-width 420px CSS ---- */
 
 
-/* ---- Start of max-width 380px CSS ---- */
-@media all and (max-width: 380px) {
-	
+/* ---- Start of max-width 360px CSS ---- */
+@media all and (max-width: 360px) {
+.video-cover {padding: 14px 42px 0px;width: 330px;min-height: 174px;
+  background-size: 330px 172px;}
+.tab_img {padding-left: 62px;}   
+.product-video iframe {height: 190px;margin: 10px 0%;}	
 }
-/* ---- End of max-width 380px CSS ---- */
+/* ---- End of max-width 360px CSS ---- */
 @media all and (max-width: 769px){
     .hero-moc {
         display: none;

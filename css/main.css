@@ -1227,11 +1227,6 @@ ul.nav{}
 .navbar-brand span{
     font-family: 'Montserrat', sans-serif !important;
 }
-/* 13-09-2021 Start */
-/* ul.nav > li {
-    position: relative;
-} */
-/* 13-09-2021 End */
 ul.nav > li > a {
     color: #204163;
     font-family: 'Work Sans', sans-serif;
@@ -1959,15 +1954,15 @@ background-color: #623694;
     font-size: 40px;
     margin-bottom: 15px;
 }
-.features-item:hover,
+/*.features-item:hover,
 .features-item.active{
     -webkit-box-shadow: 0px 0px 100px 0px rgba(64, 1, 4, 0.1), 0px -6px 0px 0px rgba(248, 99, 107, 0.004);
     box-shadow: 0px 0px 100px 0px rgba(64, 1, 4, 0.1), 0px -6px 0px 0px rgba(248, 99, 107, 0.004);
     transition: all 0.2s ease-in-out;
-}
+}*/
 
 /*========== Features Style 2 ==========*/
-.features-section{}
+
 .features-item.item-2{
     text-align: left;
     padding: 75px 40px;
@@ -2006,7 +2001,122 @@ background-color: #623694;
     visibility: hidden;
     opacity: 0;
 }
+.fuatures-outerline{float: left;width: 100%;}
+.fuatures-flowitems{float: left; width: 40%; position: relative;}
+.fuatures-flowtask{float: left; width: 40%; margin-top:50px; position: relative;}
+.futurenilldesk{float: left; width: 20%;}
+.group-section{float: left; width: 100%;}
+.group-clipart{float: left; width: 100%;margin-bottom: 10px;}
+.group-clipart img{max-width: 70%;}
+.future-curveline{position: absolute;margin-top: 108px;}
+.group-consol{float: left;width: 100%;}
 
+/* ==========================================================================
+   web contact upload css Section
+   ========================================================================== */
+.carousel-video{float: left;width: 100%;margin: 80px 0%;}
+.video-cover{
+    background: url(https://assets.animatron.com/images/landing/new/macbook-540x304-2x.png) no-repeat 0 0 transparent;
+    padding: 23px 68px 0px;width: 540px;min-height: 367px;position: relative;background-size: 536px 284px;}
+.main-animation{}
+.contents-points{float: left;width: 100%;}
+.contents-points li{float: left;width: 100%;margin: 4px 0%;font-size: 16px;list-style: circle;list-style-position: inside;}
+.product-video{float: left;width: 100%;}
+.product-video iframe{float: left;width:96%;height: 500px;margin: 0px 2%;box-shadow: 0px 0px 6px 0px #623694;
+    border: 6px solid #fff;border-radius: 20px;} 
+.bc-block{width: 50px;
+    margin-bottom: 10px;}
+
+
+
+/*============== Groupin_flow_area css =============*/
+.software_service_area {
+  background: #ffffff;
+}
+
+.software_service_tab {
+  margin: 0px;
+  border: 0px;
+  display: block;
+}
+
+.software_service_tab .nav-item {
+  margin: 0px;
+}
+
+.software_service_tab .nav-item .nav-link {
+  display: block;
+  padding: 0px 32px 0px 40px;
+  -webkit-transition: border-left-color .25s linear;
+  -o-transition: border-left-color .25s linear;
+  transition: border-left-color .25s linear;
+  border-radius: 0px;
+  border: 0px;line-height: 68px;
+  border-left: 6px solid #e6e8ef;
+  background: transparent;
+  font-size: 16px;
+  color: #475f7b;
+  position: relative;
+}
+
+.software_service_tab .nav-item .nav-link:before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 7px 0 7px 8px;
+  border-color: transparent transparent transparent #623694;
+  position: absolute;
+  left: -2px;
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  opacity: 0;
+}
+
+.software_service_tab .nav-item .nav-link.active {
+  border-left-color: #623694;
+  color: #623694;
+}
+
+.software_service_tab .nav-item .nav-link.active:before {
+  opacity: 1;
+}
+
+/*============= design_tab_area css ============*/
+
+.tab-content .tab-pane .tab_img img {
+  -webkit-transform: translateX(20px);
+  -ms-transform: translateX(20px);
+  transform: translateX(20px);
+  -webkit-transition: all 0.3s linear;
+  -o-transition: all 0.3s linear;
+  transition: all 0.3s linear;
+  max-width: 100%;
+}
+
+.tab-content .tab-pane.show .tab_img img {
+  -webkit-transform: translateX(0);
+  -ms-transform: translateX(0);
+  transform: translateX(0);
+}
+.tab_img img{width: 66%;
+    margin: 0px 17%;}
+.inprogress {
+    float: left;
+    width: 100%;
+    padding-left: 5%;
+}
+
+.tab-content .tab_img {
+  margin-right: -160px;
+  padding-left: 120px;
+  max-width: 100%;
+  
+  max-width: 100% !important;
+}
+/*============== Groupin_flow_area css  end=============*/
 /* ==========================================================================
    Content Section
    ========================================================================== */
@@ -2028,11 +2138,8 @@ background-color: #623694;
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center center;
-    width: 100%;
-    height: 100%;
-    left: 0;
-    top: 0;
-    z-index: -1;
+    width: 100%;height: 100%;
+    left:0;top:0;z-index: -1;
 }
 .dashboard-moc{
     position: absolute;
@@ -2040,10 +2147,8 @@ background-color: #623694;
     background-repeat: no-repeat;
     background-size: 60%;
     background-position: left center;
-    width: 100%;
-    height: 100%;
-    left: -60px;
-    top: 30px;
+    width: 100%;height: 100%;
+    left: -60px;top: 30px;
 }
 .dashboard-moc-2{
     position: absolute;
@@ -2051,11 +2156,8 @@ background-color: #623694;
     background-repeat: no-repeat;
     background-size: contain;
     background-position: right center;
-    width: 100%;
-    height: 100%;
-    right: 0;
-    top: 0;
-    z-index: -1;
+    width: 100%;height: 100%;
+    right: 0;top: 0;z-index: -1;
 }
 
 /* ==========================================================================
@@ -2070,10 +2172,8 @@ background-color: #623694;
     background-position: center center;
     background-repeat: no-repeat;
     background-size: 85%;
-    width: 431px;
-    height: 730px;
-    top: -90px;
-    left: 130px;
+    width: 431px;height: 730px;
+    top: -90px;left: 130px;
 }
 .content-list-item .content-moc-2{width: 70%;}
 .content-list-info{}
@@ -2082,10 +2182,8 @@ background-color: #623694;
 .content-list-info .content-info{}
 .content-list li{
     font-family: "Poppins",sans-serif;
-    color: #204163;
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 38px;
+    color: #204163;font-size: 14px;
+    font-weight: 600;line-height: 38px;
 }
 .content-list li i{
     margin-right: 10px;
@@ -2110,8 +2208,7 @@ background-color: #623694;
     box-shadow: 0px 50px 100px 0px rgba(64, 1, 4, 0.1), 0px -6px 0px 0px rgba(248, 99, 107, 0.004);
 }
 .counter-item i{
-    font-size: 40px;
-    margin-bottom: 15px;
+    font-size: 40px;margin-bottom: 15px;
 }
 .counter-item h3{
     font-size: 28px;
@@ -2138,17 +2235,14 @@ background-color: #623694;
 }
 .counter-content h2 .odometer.odometer-auto-theme{
     font-family: "Poppins", sans-serif;
-    font-size: inherit;
-    line-height: 1;
+    font-size: inherit;line-height: 1;
     color: inherit;
 }
 .counter-content h3{
     font-family: "Work Sans",sans-serif;
-    font-size: 12px;
-    font-weight: 600;
+    font-size: 12px;font-weight: 600;
     text-transform: uppercase;
-    color: #8495a7;
-    margin: 0;
+    color: #8495a7;margin: 0;
 }
 
 /* ==========================================================================
@@ -2157,23 +2251,16 @@ background-color: #623694;
 .testimonial-section{}
 .testimonial-wrap{}
 .testimonial-carousel .owl-item{
-    padding-top: 60px;
-    padding: 60px 20px 40px;
+    padding-top: 60px; padding: 60px 20px 40px;
 }
 .testimonial-item{
-    background-color: #fff;
-    position: relative;
-    padding: 30px;
+    background-color: #fff;position: relative;
+    padding: 30px;z-index: -1;
     box-shadow: 0px 3px 20px 0px rgba(50, 65, 80, 0.1);
-    z-index: -1;
 }
 .testi-thumb{   
-    position: absolute;
-    height: 100px;
-    width: 100px;
-    left: 30px;
-    top: -55px;
-    z-index: 1;
+    position: absolute;height: 100px;width: 100px;
+    left: 30px;top: -55px;z-index: 1;
 }
 .testimonial-item img{
     width: 80px!important;
@@ -2251,35 +2338,29 @@ background-color: #623694;
     background-repeat: no-repeat;
     background-size: cover;
     border-radius: 50%;
-    left: 0;
-    top: 0;
+    left: 0;top: 0;
     box-shadow: 0 10px 20px 0 rgba(0,0,0,.20)
 }
 
 .clients-thumb .ct-thumb.thumb-1{
     background-image: url(../img/question.svg);
-    width: 100px;
-    height: 100px;
+    width: 100px;height: 100px;
     -webkit-animation: thumb-scale-up-one 7s infinite linear;
     animation: thumb-scale-up-one 7s infinite linear;
     background-color: #36bca1;
 }
 .clients-thumb .ct-thumb.thumb-2{
     background-image: url(../img/question.svg);
-    width: 120px;
-    height: 120px;
-    left: 150px;
-    top: -50px;
+    width: 120px;height: 120px;
+    left: 150px;top: -50px;
     -webkit-animation: thumb-scale-up-two 6s infinite linear;
     animation: thumb-scale-up-two 6s infinite linear; 
     background-color: #623694; 
 }
 .clients-thumb .ct-thumb.thumb-3{
     background-image: url(../img/answer.svg);
-    width: 90px;
-    height: 90px;
-    top: 170px;
-    left: 50px;
+    width: 90px;height: 90px;
+    top: 170px;left: 50px;
     -webkit-animation: thumb-scale-up-three 8s infinite linear;
     animation: thumb-scale-up-three 8s infinite linear;
     background-size: 65% 65%;
@@ -2288,10 +2369,8 @@ background-color: #623694;
 }
 .clients-thumb .ct-thumb.thumb-4{
     background-image: url(../img/answer.svg);
-    width: 110px;
-    height: 110px;
-    left: 300px;
-    top: 100px;
+    width: 110px;height: 110px;
+    left: 300px;top: 100px;
     -webkit-animation: thumb-scale-up-one 4s infinite linear;
     animation: thumb-scale-up-one 4s infinite linear;
     background-size: 65% 65%;
@@ -2300,10 +2379,8 @@ background-color: #623694;
 }
 .clients-thumb .ct-thumb.thumb-5{
     background-image: url(../img/question.svg);
-    width: 130px;
-    height: 130px;
-    left: 150px;
-    top: 260px;
+    width: 130px;height: 130px;
+    left: 150px;top: 260px;
     -webkit-animation: thumb-scale-up-three 8s infinite linear;
     animation: thumb-scale-up-three 8s infinite linear;
     background-color: #0099e5;
@@ -2322,17 +2399,13 @@ background-color: #623694;
 .testimonial-content{}
 .testimonial-content .ratting li{display: inline-block;}
 .testimonial-content .ratting li i{
-    color: #fab702;
-    margin-bottom: 20px;
+    color: #fab702;margin-bottom: 20px;
 }
 .testi-img{
-    display: flex;
-    align-items: center;
-    margin-top: 50px;
+    display: flex;align-items: center;margin-top: 50px;
 }
 .owl-nav div{
-    display: inline-block;
-    margin-right: 20px;
+    display: inline-block;margin-right: 20px;
 }
 
 @-webkit-keyframes thumb-thumb-scale-up-one {
@@ -2415,34 +2488,23 @@ background-color: #623694;
 /* ==========================================================================
    FAQ Section
    ========================================================================== */
-.faq-section {
-    position: relative;
-}
+.faq-section {position: relative;}
 .faq-shape {
     position: absolute;
     background-image: url(../img/content-5.png);
     background-position: top left;
     background-repeat: no-repeat;
     background-size: 70%;
-    width: 869px;
-    height: 733px;
-    left: -130px;
-    top: 35px;
+    width: 869px;height: 733px;
+    left: -130px;top: 35px;
 }
-.faq-wrap {
-    display: flex;
+.faq-wrap {display: flex;
     align-items: center;
 }
 .faq-wrap .section-heading{}
 .faq-wrap .section-heading h2{}
-.faq-wrap .section-heading p {
-    margin: 15px 0;
-}
-.acc-item {
-    /* background-color: #fff; */
-    border: 0;
-    border-radius: 5px;
-}
+.faq-wrap .section-heading p {margin: 15px 0;}
+.acc-item {border: 0;border-radius: 5px;}
 #accordion .acc-item:not(:last-of-type), #accordion1 .acc-item:not(:last-of-type) {
     margin: 0 0 5px;
 }
@@ -2479,15 +2541,11 @@ background-color: #623694;
     font-family: "Font Awesome 5 Free";
     font-size: 12px;
     position: absolute;
-    left: 3%;
-    top: 0;
-    bottom: 0;
-    margin: auto;
-    color: #36bba0;
+    left: 3%;top: 0;bottom: 0;
+    margin: auto;color: #36bba0;
     box-shadow: 0 0 10px 0 #f4f4f4;
     background-color: #fff;
-    width: 25px;
-    height: 25px;
+    width: 25px;height: 25px;
     text-align: center;
     line-height: 25px;
     border-radius: 50%;
@@ -2497,8 +2555,7 @@ background-color: #623694;
 .active-acc h5 a:before {
     background-color: #f76b1c;
     border-color: #f76b1c;
-    color: #fff;
-    content: "\f068";
+    color: #fff;content: "\f068";
     transition: all 0.3s linear;
 }
 .home-3-acc .active-acc h5 a:before {
@@ -2517,9 +2574,7 @@ background-color: #623694;
     padding-top: 6px;
     padding-bottom: 10px;
 }
-.faq-moc {
-    text-align: center;
-}
+.faq-moc {text-align: center;}
 
 /* ==========================================================================
    Team Section
