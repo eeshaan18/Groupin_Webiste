@@ -333,6 +333,7 @@
         line-height: 36px;
         letter-spacing: 0;
     }
+    .statistics__item[data-v-1e38c9d5] {text-align: left;}
 }
 /* ---- End of max-width 580px CSS ---- */
 
@@ -342,7 +343,9 @@
 .video-cover {padding: 14px 42px 0px;width: 330px;min-height: 174px;
   background-size: 330px 172px;}
 .tab-content .tab_img {padding-left: 48px;} 
-.product-video iframe {height: 190px;margin: 10px 0%;}     
+.product-video iframe {height: 190px;margin: 10px 0%;} 
+.header-right .menu-btn {padding: 0 18px;}   
+.navbar-brand img{height: 42px !important;} 
 }
 /* ---- End of max-width 420px CSS ---- */
 
@@ -352,7 +355,14 @@
 .video-cover {padding: 14px 42px 0px;width: 330px;min-height: 174px;
   background-size: 330px 172px;}
 .tab_img {padding-left: 62px;}   
-.product-video iframe {height: 190px;margin: 10px 0%;}	
+.product-video iframe {height: 190px;margin: 10px 0%;}
+.navbar-brand{margin: 0px;}
+.navbar-brand img{height: 38px !important;} 	
+}
+@media all and (max-width: 320px) {
+.navbar-brand img{height: 34px !important;}
+.header-right .menu-btn {padding: 0 10px;}
+.menu-btn {font-size: 10px;line-height: 34px;}
 }
 /* ---- End of max-width 360px CSS ---- */
 @media all and (max-width: 769px){

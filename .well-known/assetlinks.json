@@ -1,6 +1,16 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target" : { "namespace": "android_app", "package_name": "com.groupin",
-               "sha256_cert_fingerprints": ["FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C", "37:DA:08:E6:1E:A3:92:3B:B0:9B:41:36:10:C2:A9:42:77:15:C4:3B:47:B1:D0:7A:79:26:7B:A5:84:5F:48:D6"] }
-}]
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.groupin",
+      "sha256_cert_fingerprints": [
+        "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C",
+        "37:DA:08:E6:1E:A3:92:3B:B0:9B:41:36:10:C2:A9:42:77:15:C4:3B:47:B1:D0:7A:79:26:7B:A5:84:5F:48:D6",
+        "03:B2:F4:44:7B:31:29:6E:90:3A:97:CB:6F:63:C6:5A:1A:A5:4D:FA:C3:83:D4:BC:4F:27:16:C5:2D:C0:C6:8F"
+      ]
+    }
+  }
+]
