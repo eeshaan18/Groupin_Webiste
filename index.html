@@ -14,50 +14,54 @@
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
         integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
 
-         <style>
-          .buttons_next_pre{
-              position: absolute;
-  z-index: 10;
-  bottom: 58px;
+    <style>
+        .buttons_next_pre {
+            position: absolute;
+            z-index: 10;
+            bottom: 58px;
 
-  right: 125px;
+            right: 125px;
 
-          }
-            .para_heading{
-                margin-bottom: -29px !important;
-    font-weight: bold;
-    font-size: 18px !important;
-    line-height: 31px;
-            }
-            .para3{
-                 margin-bottom: -29px !important;
-                 margin-top: 12px;
-    font-weight: bold;
-    font-size: 18px !important;
-    line-height: 42px;
-            }
-            .para2{
-                margin-bottom: -29px !important;
-    font-weight: bold;
-    font-size: 18px !important;
-    line-height: 42px;
-            }
+        }
+
+        .para_heading {
+            margin-bottom: -29px !important;
+            font-weight: bold;
+            font-size: 18px !important;
+            line-height: 31px;
+        }
+
+        .para3 {
+            margin-bottom: -29px !important;
+            margin-top: 12px;
+            font-weight: bold;
+            font-size: 18px !important;
+            line-height: 42px;
+        }
+
+        .para2 {
+            margin-bottom: -29px !important;
+            font-weight: bold;
+            font-size: 18px !important;
+            line-height: 42px;
+        }
+
         .slider-wrapper {
             position: relative;
             overflow: hidden;
         }
-        
+
         .slider-container {
             display: flex;
             transition: transform 0.5s ease-in-out;
         }
-        
+
         .slide {
             min-width: 100%;
             display: flex;
             align-items: center;
         }
-        
+
         .nav-button {
             position: absolute;
             top: 50%;
@@ -76,64 +80,69 @@
             justify-content: center;
             transition: background 0.3s ease;
         }
-        
+
         .nav-button:hover {
             background: #7a45b0;
         }
-        
+
         .nav-button:disabled {
             background: #ccc;
             cursor: not-allowed;
         }
-        
+
         .nav-button.prev {
             left: 10px;
         }
-        
+
         .nav-button.next {
             right: 10px;
         }
-        
+
         .hero-wrap {
             min-height: 500px;
         }
+
         .nav-button:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-    pointer-events: none; /* Prevents clicking when disabled */
-}
+            opacity: 0.5;
+            cursor: not-allowed;
+            pointer-events: none;
+            /* Prevents clicking when disabled */
+        }
 
-/* Mobile responsive - center buttons */
-@media (max-width: 768px) {
-    .buttons_next_pre{
-    
-        position: absolute;
-        z-index: 10;
-       bottom: 31px;
-        right: 104px;
-    }
-    .nav-button.prev {
-    left: 10px;
-    margin: 0px 10px;
-    }
-  
-}
+        /* Mobile responsive - center buttons */
+        @media (max-width: 768px) {
+            .buttons_next_pre {
 
-/* Extra small devices */
-@media (max-width: 480px) {
-    .buttons_next_pre{
+                position: absolute;
+                z-index: 10;
+                bottom: 31px;
+                right: 104px;
+            }
 
-        position: absolute;
-        z-index: 10;
-        bottom: 30px;
-        right: 70px;
-    }
-    .nav-button.prev {
-    left: 10px;
-    margin: 0px 10px;
-}
-}
+            .nav-button.prev {
+                left: 10px;
+                margin: 0px 10px;
+            }
+
+        }
+
+        /* Extra small devices */
+        @media (max-width: 480px) {
+            .buttons_next_pre {
+
+                position: absolute;
+                z-index: 10;
+                bottom: 30px;
+                right: 70px;
+            }
+
+            .nav-button.prev {
+                left: 10px;
+                margin: 0px 10px;
+            }
+        }
     </style>
+
     <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
         integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
         crossorigin="anonymous"></script>
@@ -194,11 +203,13 @@
         <div class="spinner"></div>
     </div>
     <!-- Preloader -->
+
     <header id="header" class="header-section">
         <div class="container-fluid">
             <nav class="navbar">
-                <a href="index.html" class="navbar-brand"><img style="height: 50px;" src="img/Gin-Logo-purple.png"
-                        alt="GroupIN App"></a>
+                <a href="index.html" class="navbar-brand gmi-logo-blend">
+                    <img src="img/logo.png" alt="GroupIN App">
+                </a>
                 <div class="d-flex menu-wrap">
                     <div id="mainmenu" class="mainmenu">
                         <ul class="nav">
@@ -216,7 +227,8 @@
                                                             <a href="about.html">
                                                                 <h3 class="mb-1 pb-0"><i class="fas fa-home"></i>About
                                                                     Company</h3>
-                                                                <p>Know more about GroupIN and Mision, Vision, Goals and
+                                                                <p>Know more about GroupIN.App and Mision, Vision, Goals
+                                                                    and
                                                                     Talent behind the company</p>
                                                             </a>
                                                         </li>
@@ -361,7 +373,8 @@
                                                             <a target="_blank" href="https://blog.groupin.app/">
                                                                 <h3 class="mb-1 pb-0"><i class="fas fa-book"></i> Blog
                                                                 </h3>
-                                                                <p>GroupIN Newsroom, Tips, Value Content, Work Ethnics
+                                                                <p>GroupIN.App Newsroom, Tips, Value Content, Work
+                                                                    Ethnics
                                                                     with Professional Environment.</p>
                                                             </a>
                                                         </li>
@@ -369,7 +382,7 @@
                                                             <a href="https://blog.groupin.app/tag/press-release/">
                                                                 <h3 class="mb-1 pb-0"><i class="far fa-newspaper"></i>
                                                                     Press Release </h3>
-                                                                <p>Get Upto date feature release &amp; GroupIN's
+                                                                <p>Get Upto date feature release &amp; GroupIN.App's
                                                                     Ambitious projects.</p>
                                                             </a>
                                                         </li>
@@ -377,7 +390,8 @@
                                                             <a href="careers.html">
                                                                 <h3 class="mb-1 pb-0"><i class="fas fa-briefcase"></i>
                                                                     Careers</h3>
-                                                                <p>Get a jump in your career in GroupIN, We are always
+                                                                <p>Get a jump in your career in GroupIN.App, We are
+                                                                    always
                                                                     open to talents.</p>
                                                             </a>
                                                         </li>
@@ -391,16 +405,18 @@
                                                                 <h3 class="mb-1 pb-0"><i
                                                                         class="fas fa-chalkboard-teacher"></i> Guide
                                                                 </h3>
-                                                                <p>This guide provides information to GroupIN users on
-                                                                    how to use GroupIN in detail. It explains detail
-                                                                    procedures, features and use of GroupIN application.
+                                                                <p>This guide provides information to GroupIN.App users
+                                                                    on
+                                                                    how to use GroupIN.App in detail. It explains detail
+                                                                    procedures, features and use of GroupIN.App
+                                                                    application.
                                                                 </p>
                                                             </a>
                                                         </li>
                                                         <li>
                                                             <a href="#download-app-section">
                                                                 <h3 class="mb-1 pb-0"><i class="fas fa-download"></i>
-                                                                    Download and Install GroupIN</h3>
+                                                                    Download and Install GroupIN.App</h3>
                                                                 <p class="mb-2">Download from the following links:</p>
                                                             </a>
                                                             <p class="mb-2 pl-4">For iOS users: <a class="d-inline p-2"
@@ -427,14 +443,14 @@
                                                             <a href="contact.html">
                                                                 <h3 class="mb-1 pb-0"><i class="fab fa-wpforms"></i>
                                                                     Contact</h3>
-                                                                <p>Reach us with your Inquiries about GroupIN.</p>
+                                                                <p>Reach us with your Inquiries about GroupIN.App.</p>
                                                             </a>
                                                         </li>
                                                         <li>
                                                             <a href="https://groupin.app/contact.html">
                                                                 <h3 class="mb-1 pb-0"><i class="fas fa-headset"></i>Talk
                                                                     to Expert</h3>
-                                                                <p>Want a demo? Walk through of GroupIN? Talk to our
+                                                                <p>Want a demo? Walk through of GroupIN.App? Talk to our
                                                                     experts.</p>
                                                             </a>
                                                         </li>
@@ -469,564 +485,1185 @@
         </div>
     </header>
     <!--/. header-section -->
+
     <div class="header-height" style="height: 80px;"></div>
-    <section id="home" class="hero-section d-flex align-items-center">
-        <div class="anim-elements">
-            <div class="anim-element"><i class="fas fa-thumbs-up"></i></div>
-            <div class="anim-element"><i class="fas fa-comments"></i></div>
-            <div class="anim-element"><i class="fas fa-heart"></i></div>
-            <div class="anim-element"><i class="fas fa-users"></i></div>
-            <div class="anim-element"><i class="fas fa-grin-beam"></i></div>
-        </div>
-        <div class="container">
-            <div class="row hero-wrap d-flex align-items-center">
-                <div class="col-lg-6 sm-padding">
-                    <div class="hero-content">
-                        <h4><i class="fa fa-check"></i>#MeetLessCollaborateMore</h4>
-                        <h2>India's conversational commerce platform. Chat, Shop, Book & Pay with UPI!</h2>
-                        <p>GroupIN is the platform where you can collaborate privately with your like-minded ones
-                            without worrying.</p>
-                        <div class="btn-group-left">
-                            <a href="https://apps.apple.com/us/app/groupin-app/id1592637390" target="_blank"><img
-                                    class="mt-2 mb-2 mt-lg-0 mb-lg-0" src="img/appstore.png" alt="appstore"></a>
-                            <a href="https://play.google.com/store/apps/details?id=com.groupin" target="_blank"><img
-                                    class="mt-2 mb-2 mt-lg-0 mb-lg-0" src="img/playstore.png" alt="playstore"></a>
-                        </div>
-                        <div class="Environment-tree">
-                            <div class="Environment-save">
-                                <img src="img/environment.gif">
-                            </div>
-                        </div>
+
+    <section class="hero-premium-mesh py-5 position-relative overflow-hidden">
+        <div class="noise-overlay"></div>
+        <div class="ambient-blob blob-purple"></div>
+        <div class="ambient-blob blob-lavender"></div>
+        <div class="glass-shape shape-circle"></div>
+        <div class="glass-shape shape-pill"></div>
+
+        <div class="container position-relative" style="z-index: 10;">
+            <div class="row align-items-center gy-5 min-vh-75">
+
+                <div class="col-lg-6 pe-lg-5 wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge mb-4">
+                        <i class="fas fa-crown me-2" style="color: #8b5cf6;"></i>#1 Conversational Commerce
+                    </span>
+
+                    <h1 class="display-4 hero-title mb-4">
+                        Turn Conversations <br>Into <span class="groupin-gradient-text text-glow">Conversions.</span>
+                    </h1>
+
+                    <p class="hero-subtitle mb-5">
+                        The ultimate conversational commerce platform. Chat securely, build thriving communities, and
+                        sell products directly through messages—all in one seamless app.
+                    </p>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3">
+                        <a href="#" class="app-btn-link"><img src="img/appstore.png" alt="App Store"
+                                class="app-btn-img shadow-sm"></a>
+                        <a href="#" class="app-btn-link"><img src="img/playstore.png" alt="Play Store"
+                                class="app-btn-img shadow-sm"></a>
                     </div>
                 </div>
-                <div class="col-lg-2 sm-padding d-none d-lg-block"></div>
-                <div class="col-lg-4 sm-padding">
-                    <div id="carouselExampleControls" class="carousel slide mt-0 mt-lg-5" data-ride="carousel">
-                        <div class="carousel-inner">
-                            <div class="carousel-item active"><img class="d-block" src="img/2.png" alt="First slide">
+
+                <div class="col-lg-6 text-center wow fadeInRight" data-wow-delay="300ms">
+                    <div class="hero-mockup-container">
+
+                        <div id="hero-cards-container">
+                            <div class="float-card ultra-glass card-top-right active-card" data-for-slide="0">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="icon-circle bg-success-light text-success"><i class="fas fa-check"></i>
+                                    </div>
+                                    <div class="text-start">
+                                        <h6 class="mb-0 fw-bold text-dark" style="font-size:0.9rem;">Payment Received
+                                        </h6>
+                                        <small class="text-muted fw-medium" style="font-size:0.8rem;">₹ 2,050.00</small>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="carousel-item"><img class="d-block" src="img/5.png" alt="Second slide"></div>
-                            <div class="carousel-item"><img class="d-block" src="img/6.png" alt="Third slide"></div>
-                            <div class="carousel-item"><img class="d-block" src="img/banner.png" alt="Fourth slide">
+                            <div class="float-card ultra-glass card-bottom-left active-card" data-for-slide="0">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="icon-circle bg-purple-light text-purple"><i
+                                            class="fas fa-shopping-cart"></i></div>
+                                    <div class="text-start">
+                                        <h6 class="mb-0 fw-bold text-dark" style="font-size:0.9rem;">New Order!</h6>
+                                        <small class="text-muted fw-medium" style="font-size:0.8rem;">From: Rahul
+                                            Sharma</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="float-card ultra-glass card-top-right" data-for-slide="1">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="icon-circle bg-info-light text-info"><i class="fas fa-users"></i></div>
+                                    <div class="text-start">
+                                        <h6 class="mb-0 fw-bold text-dark" style="font-size:0.9rem;">Group Update</h6>
+                                        <small class="text-muted fw-medium" style="font-size:0.8rem;">14 new members
+                                            joined</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="float-card ultra-glass card-bottom-left" data-for-slide="2">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="icon-circle bg-warning-light text-warning"><i
+                                            class="fas fa-file-alt"></i></div>
+                                    <div class="text-start">
+                                        <h6 class="mb-0 fw-bold text-dark" style="font-size:0.9rem;">Form Submitted</h6>
+                                        <small class="text-muted fw-medium" style="font-size:0.8rem;">Student
+                                            Registration</small>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                        <a class="carousel-control-prev" href="#carouselExampleControls" role="button"
-                            data-slide="prev"><i class="fa fa-angle-left"></i></a>
-                        <a class="carousel-control-next" href="#carouselExampleControls" role="button"
-                            data-slide="next"><i class="fa fa-angle-right"></i></a>
+
+                        <div class="hero-mockup-wrapper">
+                            <div class="mockup-slider">
+                                <img src="img/screens/5.png" alt="Ecommerce" class="app-screen-img active-slide">
+                                <img src="img/screens/4.png" alt="Community" class="app-screen-img">
+                                <img src="img/screens/9.jpeg.png" alt="Forms" class="app-screen-img">
+                            </div>
+                        </div>
+
+                        <div class="progress-slider-controls mt-5">
+                            <div class="progress-pill active" onclick="switchHeroSlide(0)">
+                                <div class="progress-fill"></div>
+                            </div>
+                            <div class="progress-pill" onclick="switchHeroSlide(1)">
+                                <div class="progress-fill"></div>
+                            </div>
+                            <div class="progress-pill" onclick="switchHeroSlide(2)">
+                                <div class="progress-fill"></div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </div>
         </div>
     </section>
     <!--/. hero-section-->
-    <section class="content-section pos-rel padding mt-5" style="background: #f3f4fb;">
-        <div class="left-pattern d-none d-lg-block"></div>
-        <!-- <div class="container">
 
-            <div class="row hero-wrap d-flex align-items-center">
-                 <div class="col-lg-6 sm-padding">
-                        <div id="carouselExampleControls" class="carousel slide mt-0 mt-lg-5" data-ride="carousel">
-                            <div class="carousel-inner">
-                                <div class="carousel-video">
-                                    <div class="video-cover">
-                                        <video class="main-animation" autoplay="" loop="" muted="" width="100%" height="100%">
-                                            <source src="https://videos.animatron.com/Thousands+of+Preanimated+Objects.mp4" type="video/mp4">
-                                            <source src="https://videos.animatron.com/Thousands+of+Preanimated+Objects.webm" type="video/webm">
-                                        </video>
-                                    </div>
+    <section class="gmi-transform-section py-5 position-relative" id="erp-transform">
+        <div class="gmi-erp-bg-fade"></div>
+        <div class="gmi-transform-glow erp-glow-left"></div>
 
-                                </div>
-                            </div>
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="100ms">
+                    <span class="gmi-soft-pill mb-4">
+                        <i class="fas fa-server me-2"></i>SaaS Message Bot
+                    </span>
+
+                    <h2 class="display-4 fw-bold text-dark mb-4" style="letter-spacing: -1.5px; line-height: 1.15;">
+                        Transform Your ERP Into a<br>
+                        <span class="groupin-gradient-text">Real-Time Communication</span><br>
+                        Infrastructure.
+                    </h2>
+
+                    <p class="text-muted mb-5" style="font-size: 1.15rem; line-height: 1.8; max-width: 520px;">
+                        Seamlessly sync GroupIN.App with your existing systems to launch targeted broadcasts and
+                        personalize
+                        messaging at scale. Track delivery in real-time while cutting traditional SMS costs by up to
+                        60%.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 align-items-center gmi-cta-group">
+                        <a href="https://connect.groupin.app/" class="gmi-btn-primary">
+                            Connect.GroupIN
+                        </a>
+                        <a href="https://connect.groupin.app/comparision.html" class="gmi-btn-slate-ghost">
+                            Intelligence Report
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-center wow fadeInRight" data-wow-delay="300ms">
+
+                    <div class="gmi-schematic-canvas">
+
+                        <div class="canvas-grid"></div>
+                        <div class="canvas-core-glow"></div>
+                        <div class="canvas-circuit line-1"></div>
+                        <div class="canvas-circuit line-2"></div>
+                        <div class="canvas-circuit line-3"></div>
+
+                        <div class="gmi-transform-floater position-relative z-2">
+                            <svg width="480" height="420" viewBox="0 0 480 420" fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                                style="max-width: 100%; height: auto; filter: drop-shadow(0 25px 35px rgba(107, 33, 168, 0.2));">
+                                <defs>
+                                    <linearGradient id="gPurple" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#7B3FC4" />
+                                        <stop offset="100%" stop-color="#3D1A6E" />
+                                    </linearGradient>
+                                    <linearGradient id="gPurpleLite" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#A76EE0" />
+                                        <stop offset="100%" stop-color="#7B3FC4" />
+                                    </linearGradient>
+                                    <linearGradient id="gGreen" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#00E0A8" />
+                                        <stop offset="100%" stop-color="#00A87A" />
+                                    </linearGradient>
+                                    <linearGradient id="gDarkGlass" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#2A1B44" stop-opacity="0.8" />
+                                        <stop offset="100%" stop-color="#160D24" stop-opacity="0.9" />
+                                    </linearGradient>
+                                    <filter id="shadow1" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="rgba(0,0,0,0.6)" />
+                                    </filter>
+                                    <filter id="shadow2" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="rgba(0,0,0,0.4)" />
+                                    </filter>
+                                </defs>
+
+                                <g filter="url(#shadow1)">
+                                    <polygon points="240,130 340,170 240,210 140,170" fill="url(#gPurpleLite)" />
+                                    <polygon points="340,170 340,240 240,280 240,210" fill="url(#gPurple)" />
+                                    <polygon points="240,210 240,280 140,240 140,170" fill="#2D1152" />
+
+                                    <circle cx="220" cy="165" r="4" fill="#00E0A8" opacity=".9">
+                                        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s"
+                                            repeatCount="indefinite" />
+                                    </circle>
+                                    <circle cx="235" cy="172" r="4" fill="#00E0A8" opacity=".7">
+                                        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.2s"
+                                            repeatCount="indefinite" />
+                                    </circle>
+                                    <circle cx="250" cy="165" r="4" fill="#FFB800" opacity=".9">
+                                        <animate attributeName="opacity" values="1;0.4;1" dur="1.4s"
+                                            repeatCount="indefinite" />
+                                    </circle>
+
+                                    <line x1="155" y1="190" x2="225" y2="225" stroke="rgba(255,255,255,.25)"
+                                        stroke-width="1.5" />
+                                    <line x1="155" y1="200" x2="225" y2="235" stroke="rgba(255,255,255,.25)"
+                                        stroke-width="1.5" />
+                                    <line x1="155" y1="210" x2="225" y2="245" stroke="rgba(255,255,255,.25)"
+                                        stroke-width="1.5" />
+
+                                    <text x="240" y="250" text-anchor="middle" font-family="Poppins,sans-serif"
+                                        font-size="11" font-weight="700" fill="rgba(255,255,255,0.7)">ERP SERVER</text>
+                                </g>
+
+                                <g transform="translate(200,60)" filter="url(#shadow2)">
+                                    <rect width="160" height="90" rx="14" fill="url(#gDarkGlass)"
+                                        stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                                    <rect x="14" y="14" width="60" height="6" rx="3" fill="#A76EE0" opacity=".3" />
+                                    <rect x="14" y="26" width="40" height="5" rx="2.5" fill="#A76EE0" opacity=".2" />
+                                    <rect x="14" y="46" width="130" height="1" rx=".5" fill="rgba(255,255,255,0.1)" />
+
+                                    <rect x="14" y="56" width="80" height="22" rx="11" fill="#5B2D8E" />
+                                    <text x="54" y="71" text-anchor="middle" font-family="Poppins,sans-serif"
+                                        font-size="9" font-weight="700" fill="#fff">GroupIN.App API</text>
+
+                                    <circle cx="108" cy="67" r="5" fill="#00C896">
+                                        <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite" />
+                                    </circle>
+                                    <circle cx="108" cy="67" r="9" fill="#00C896" opacity=".3">
+                                        <animate attributeName="r" values="9;13;9" dur="2s" repeatCount="indefinite" />
+                                    </circle>
+
+                                    <text x="14" y="25" font-family="Poppins,sans-serif" font-size="10"
+                                        font-weight="800" fill="#FFFFFF">Message Bot</text>
+                                </g>
+
+                                <g transform="translate(20,140)" filter="url(#shadow2)">
+                                    <rect width="145" height="75" rx="12" fill="url(#gDarkGlass)"
+                                        stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                                    <rect x="12" y="12" width="26" height="26" rx="8" fill="rgba(255,255,255,0.05)" />
+                                    <text x="25" y="30" text-anchor="middle" font-size="13">📢</text>
+                                    <text x="48" y="26" font-family="Poppins,sans-serif" font-size="9" font-weight="700"
+                                        fill="#FFFFFF">Broadcast</text>
+                                    <text x="48" y="37" font-family="Poppins,sans-serif" font-size="8"
+                                        fill="#A89BBE">5,000 msgs sent</text>
+                                    <rect x="12" y="48" width="120" height="5" rx="2.5" fill="rgba(255,255,255,0.1)" />
+                                    <rect x="12" y="48" width="90" height="5" rx="2.5" fill="#00C896" opacity=".9" />
+                                    <text x="12" y="68" font-family="Poppins,sans-serif" font-size="8"
+                                        fill="#A89BBE">Delivered: 4,920</text>
+                                </g>
+
+                                <g transform="translate(340,120)" filter="url(#shadow2)">
+                                    <rect width="140" height="75" rx="12" fill="url(#gDarkGlass)"
+                                        stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                                    <rect x="12" y="12" width="26" height="26" rx="8" fill="rgba(255,255,255,0.05)" />
+                                    <text x="25" y="30" text-anchor="middle" font-size="13">📝</text>
+                                    <text x="48" y="26" font-family="Poppins,sans-serif" font-size="9" font-weight="700"
+                                        fill="#FFFFFF">Template</text>
+                                    <text x="48" y="37" font-family="Poppins,sans-serif" font-size="8" fill="#A89BBE">Hi
+                                        {name}, fee due…</text>
+                                    <rect x="12" y="48" width="115" height="18" rx="6" fill="rgba(91,45,142,0.4)" />
+                                    <text x="64" y="60" text-anchor="middle" font-family="monospace" font-size="8"
+                                        fill="#E2D9F3">{name} {city} {email}</text>
+                                </g>
+
+                                <g transform="translate(320,240)" filter="url(#shadow2)">
+                                    <rect width="155" height="70" rx="12" fill="url(#gDarkGlass)"
+                                        stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+                                    <rect x="12" y="12" width="26" height="26" rx="8" fill="url(#gGreen)"
+                                        opacity=".2" />
+                                    <text x="25" y="30" text-anchor="middle" font-size="13">✉️</text>
+                                    <text x="48" y="26" font-family="Poppins,sans-serif" font-size="9" font-weight="700"
+                                        fill="#FFFFFF">Personalized</text>
+                                    <text x="48" y="37" font-family="Poppins,sans-serif" font-size="8"
+                                        fill="#A89BBE">Unique per contact</text>
+                                    <text x="12" y="60" font-family="Poppins,sans-serif" font-size="8" fill="#00E0A8"
+                                        font-weight="600">✓ Order #1234 shipped</text>
+                                </g>
+
+                                <g opacity=".8">
+                                    <line x1="280" y1="150" x2="200" y2="170" stroke="#A76EE0" stroke-width="1.5"
+                                        stroke-dasharray="6 4">
+                                        <animate attributeName="stroke-dashoffset" values="20;0" dur="1.5s"
+                                            repeatCount="indefinite" />
+                                    </line>
+                                    <line x1="240" y1="130" x2="165" y2="190" stroke="#A76EE0" stroke-width="1.5"
+                                        stroke-dasharray="6 4">
+                                        <animate attributeName="stroke-dashoffset" values="20;0" dur="2s"
+                                            repeatCount="indefinite" />
+                                    </line>
+                                    <line x1="280" y1="130" x2="340" y2="175" stroke="#A76EE0" stroke-width="1.5"
+                                        stroke-dasharray="6 4">
+                                        <animate attributeName="stroke-dashoffset" values="20;0" dur="1.8s"
+                                            repeatCount="indefinite" />
+                                    </line>
+                                    <line x1="300" y1="195" x2="340" y2="260" stroke="#00E0A8" stroke-width="1.5"
+                                        stroke-dasharray="6 4">
+                                        <animate attributeName="stroke-dashoffset" values="20;0" dur="2.2s"
+                                            repeatCount="indefinite" />
+                                    </line>
+
+                                    <circle r="4" fill="#A76EE0">
+                                        <animateMotion dur="2s" repeatCount="indefinite" path="M280,150 L200,170" />
+                                    </circle>
+                                    <circle r="4" fill="#00E0A8">
+                                        <animateMotion dur="2.5s" repeatCount="indefinite" path="M280,130 L340,175" />
+                                    </circle>
+                                </g>
+
+                                <g transform="translate(140,330)">
+                                    <rect width="200" height="36" rx="18" fill="url(#gDarkGlass)"
+                                        stroke="rgba(255,255,255,0.15)" stroke-width="1" filter="url(#shadow2)" />
+                                    <circle cx="18" cy="18" r="6" fill="#00C896">
+                                        <animate attributeName="opacity" values="1;0.4;1" dur="1.5s"
+                                            repeatCount="indefinite" />
+                                    </circle>
+                                    <text x="32" y="23" font-family="Poppins,sans-serif" font-size="11"
+                                        font-weight="600" fill="#FFFFFF">All systems operational</text>
+                                </g>
+                            </svg>
                         </div>
-                    </div> 
-                <div class="col-md-6 xs-padding">
-                    <div class="content-info mb-0 mt-0 mt-2 border-0 wow fadeInLeft" data-wow-delay="300ms">
-                        <img class="w-100 h-auto" src="img/th.png" alt="img" style="filter: opacity(0.7);" />
                     </div>
                 </div>
-
-                <div class="col-lg-6 sm-padding">
-                    <div class="hero-content">
-                        <h1 style="color: #623694;">AI Automation Tool</h1>
-                        <p style="margin-bottom:4px;font-weight: bold;font-size: 18px !important;line-height: 42px;">
-                            We've created India's first comprehensive Conversational Commerce Platform with three
-                            powerful features:<br>
-                            1st - Chat Broadcast with Shopping Cart<br>
-                            2nd - Service Booking with Payments<br>
-                            3rd - Calendar Scheduling with Payments<br style="margin-bottom:12px">
-                            All powered by instant UPI payments, and all happening right within a chat conversation.</p>
-
-                    </div>
-                </div>
-
-                 
-            </div>
-            <a class="carousel-control-prev" href="#carouselExampleControls" role="button"
-                            data-slide="prev"><i class="fa fa-angle-left"></i></a>
-                        <a class="carousel-control-next" href="#carouselExampleControls" role="button"
-                            data-slide="next"><i class="fa fa-angle-right"></i></a>
-
-        </div> -->
-    
-         <div class="container">
-        <div class="buttons_next_pre">
-            <button class="nav-button prev" id="prevBtn" onclick="previousSlide()"> &#8250;</button>
-            <button class="nav-button next" id="nextBtn" onclick="nextSlide()">&#8249;</button>
-        </div>
-        
-        <div class="slider-wrapper">
-            <div class="slider-container" id="sliderContainer">
-                
-                <div class="row hero-wrap d-flex align-items-center w-100">
-                    <div class="col-md-6 xs-padding">
-                        <div class="content-info mb-0 mt-0 mt-2 border-0 wow fadeInLeft" data-wow-delay="300ms">
-                            <img class="w-100 h-auto" id="sliderImage" src="img/th.png" alt="img" style="filter: opacity(0.7);" />
-                        </div>
-                    </div>
-
-                    <div class="col-lg-6 sm-padding">
-                        <div class="hero-content">
-                            <h1 style="color: #623694;" id="sliderTitle">AI Automation Tool</h1>
-                            <p style="margin-bottom:25px;font-weight: bold;font-size: 18px !important;line-height: 42px;" id="sliderContent">
-                                We've created India's first comprehensive Conversational Commerce Platform with three
-                                powerful features:<br>
-                                1st - Chat Broadcast with Shopping Cart<br>
-                                2nd - Service Booking with Payments<br>
-                                3rd - Calendar Scheduling with Payments<br style="margin-bottom:12px">
-                                All powered by instant UPI payments, and all happening right within a chat conversation.</p>
-                        </div>
-                    </div>
-                </div>
-                
-            </div>
-        </div>
-    </div>
-    </section><!--/. content-section -->
-    <div id="feature" class="pt-5">
-        <section class="features-section pt-5">
-            <div class="container">
-                <div class="row">
-                    <div class="col-12">
-                        <div class="section-heading text-center mb-20 wow fadeInUp" data-wow-delay="300ms">
-                            <h2>GroupIN Features</h2>
-                            <p>GroupIN safeguards your digital communications and assets. We bring you a versatile tool
-                                packed with features to blend and benefit your company’s work style.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-12">
-                        <div class="features-item wow fadeInUp" data-wow-delay="300ms">
-                            <div class="fuatures-outerline">
-                                <div class="future-curveline">
-                                    <img src="img/curveline.png">
-                                </div>
-                                <div class="fuatures-flowitems">
-                                    <div class="group-section">
-                                        <div class="group-clipart">
-                                            <img src="img/group-chat-animate.svg">
-                                        </div>
-                                        <div class="group-consol">
-                                            <h2>Private/Public Group</h2>
-                                            <p>Chat, Share & Collaborate has never been so easy & much more secure, with
-                                                unlimited members.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="futurenilldesk">&nbsp</div>
-                                <div class="fuatures-flowtask">
-                                    <div class="group-section">
-                                        <div class="group-clipart">
-                                            <img src="img/bradcast-news-animate.svg">
-                                        </div>
-                                        <div class="group-consol">
-                                            <h2>Broadcast</h2>
-                                            <p>Reaching tens of millions in just a matter of single click, with
-                                                hardbound security & features.</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="fuatures-flowitems">
-                                    <div class="group-section">
-                                        <div class="group-clipart">
-                                            <img src="img/cal.svg">
-                                        </div>
-                                        <div class="group-consol">
-                                            <h2>Calendar</h2>
-                                            <p>Smartly optimizing your day-to-day activities with fully integrated
-                                                calendar with machine learning.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="futurenilldesk">&nbsp</div>
-                                <div class="fuatures-flowtask">
-                                    <div class="group-section">
-                                        <div class="group-clipart">
-                                            <img src="img/ecommerce-campaign-animate.svg">
-                                        </div>
-                                        <div class="group-consol">
-                                            <h2>E-commerce</h2>
-                                            <p>Start selling to a wide audience & monetize your broadcast channel
-                                                integrated with GroupIN Pay.</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="fuatures-flowitems">
-                                    <div class="group-section">
-                                        <div class="group-clipart">
-                                            <img src="img/mobile-payments-animate.svg">
-                                        </div>
-                                        <div class="group-consol">
-                                            <h2>GroupIN Pay</h2>
-                                            <p>Send & Receive payments within GroupIN in an instantaneous transaction
-                                                with full encryption.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="futurenilldesk">&nbsp</div>
-                                <div class="fuatures-flowtask">
-                                    <div class="group-section">
-                                        <div class="group-clipart">
-                                            <img src="img/finance-app-animate.svg">
-                                        </div>
-                                        <div class="group-consol">
-                                            <h2>Reports</h2>
-                                            <p>you will get all details reports transactions</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section><!--/. features-section -->
-    </div>
-    <section class="content-section pos-rel padding mt-5">
-        <div class="left-pattern d-none d-lg-block"></div>
-        <div class="container">
-            <div class="row hero-wrap d-flex align-items-center">
-                <!-- <div class="col-lg-6 sm-padding">
-                        <div id="carouselExampleControls" class="carousel slide mt-0 mt-lg-5" data-ride="carousel">
-                            <div class="carousel-inner">
-                                <div class="carousel-video">
-                                    <div class="video-cover">
-                                        <video class="main-animation" autoplay="" loop="" muted="" width="100%" height="100%">
-                                            <source src="https://videos.animatron.com/Thousands+of+Preanimated+Objects.mp4" type="video/mp4">
-                                            <source src="https://videos.animatron.com/Thousands+of+Preanimated+Objects.webm" type="video/webm">
-                                        </video>
-                                    </div>
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>  -->
-                <div class="col-md-6 xs-padding">
-                    <div class="content-info mb-0 mt-0 mt-2 border-0 wow fadeInLeft" data-wow-delay="300ms">
-                        <img class="w-100 h-auto" src="img/files-upload-animate.svg" alt="img">
-                    </div>
-                </div>
-
-                <div class="col-lg-6 sm-padding">
-                    <div class="hero-content">
-                        <h1>GroupIN Web</h1>
-                        <p style="margin-bottom:4px;">We have made it easier to upload bulk contacts in Groups, you can
-                            upload unlimited contacts via GroupIN Web from a web browser.</p>
-                        <ul class="contents-points">
-                            <li>Access your Groups</li>
-                            <li>Upload in a csv file</li>
-                            <li>Unlimited Contacts</li>
-                            <li>Auto Sync Across Devices</li>
-                        </ul>
-                        <a class="default-btn" style="margin-top:16px;" href="launching-soon.html">Get Started<span
-                                style="top: 167.875px; left: 123px;"></span></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section><!--/. content-section -->
-    <section class="content-section pos-rel">
-        <div class="right-pattern d-none d-lg-block"></div>
-        <div class="container">
-            <div class="row hero-wrap d-flex align-items-center">
-
-                <div class="col-lg-6 order-lg-first order-last  sm-padding">
-                    <div class="hero-content">
-                        <h1>GroupIN Rest API</h1>
-                        <p style="margin-bottom:4px;">Use GroupIN Rest API to integrate in your applications, which
-                            allows you to query and manage meta-data about your account, groups, channel, calendar,
-                            usage, and access tokens. </p>
-                        <ul class="contents-points">
-                            <li>Documentations</li>
-                            <li>Message API</li>
-                            <li>Broadcast API</li>
-                            <li>Calendar API</li>
-                        </ul>
-                        <a class="default-btn" style="margin-top:16px;" href="launching-soon.html">Get Started<span
-                                style="top: 167.875px; left: 123px;"></span></a>
-                    </div>
-                </div>
-
-                <div class="col-md-6 xs-padding">
-                    <div class="content-info mb-0 mt-0 mt-2 border-0 wow fadeInLeft" data-wow-delay="300ms">
-                        <img class="w-100 h-auto" src="img/programmer-animate.svg" alt="img">
-                    </div>
-                </div>
-
-                <!-- <div class="col-lg-6 sm-padding" >
-                        <div id="carouselExampleControls" class="carousel slide mt-0 mt-lg-5" data-ride="carousel">
-                            <div class="carousel-inner">
-                                <div class="carousel-video">
-                                    <div class="video-cover">
-                                        <video class="main-animation" autoplay="" loop="" muted="" width="100%" height="100%">
-                                            <source src="https://videos.animatron.com/Thousands+of+Preanimated+Objects.mp4" type="video/mp4">
-                                            <source src="https://videos.animatron.com/Thousands+of+Preanimated+Objects.webm" type="video/webm">
-                                        </video>
-                                    </div>
-
-                                </div>
-                            </div>
-                        </div>
-                    </div> -->
 
             </div>
         </div>
-    </section><!--/. content-section -->
-    <section class="content-section pos-rel pt-1 pt-md-5">
-        <div class="left-pattern d-none d-lg-block"></div>
-        <div class="container">
-            <div class="col-12">
-                <div class="section-heading text-center mb-40">
-                    <h2>GroupIN Core Values</h2>
-                    <p>An unexpected focus on privacy, combined with all of the features you expect.
+    </section>
+    <!--/Connet.groupin-section -->
+
+    <section class="ai-orbit-section py-5 position-relative">
+        <div class="noise-overlay"></div>
+        <div class="ambient-glow center-glow"></div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 10;">
+
+            <div class="row justify-content-center mb-5 pb-3">
+                <div class="col-lg-8 text-center wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge mb-4">
+                        <i class="fas fa-layer-group me-2" style="color: #8b5cf6;"></i>The Core Engine
+                    </span>
+
+                    <h2 class="display-4 fw-bold text-dark mb-4" style="letter-spacing: -1.5px; line-height: 1.15;">
+                        The Conversational <span class="groupin-gradient-text">Engine.</span>
+                    </h2>
+
+                    <p class="text-muted mx-auto mb-5" style="max-width: 650px; font-size: 1.15rem; line-height: 1.8;">
+                        India's first comprehensive platform combining AI, commerce, and scheduling. Everything your
+                        business needs, happening directly inside the chat.
                     </p>
                 </div>
             </div>
 
-            <div class="row wow fadeInRight" data-wow-delay="0.4s">
-                <div class="col-lg-3 col-md-5 offset-lg-2">
-                    <ul class="nav nav-tabs software_service_tab" id="myTab" role="tablist">
-                        <li class="nav-item">
-                            <a class="nav-link active" id="de-tab" data-toggle="tab" href="#de" role="tab"
-                                aria-controls="de" aria-selected="true">Privacy</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" id="saas-tab" data-toggle="tab" href="#saas" role="tab"
-                                aria-controls="saas" aria-selected="false">Encryption</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" id="ma-tab" data-toggle="tab" href="#ma" role="tab" aria-controls="ma"
-                                aria-selected="true">Transparency</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" id="secure-tab" data-toggle="tab" href="#secure" role="tab"
-                                aria-controls="secure" aria-selected="false">No Data Stored</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" id="scale-tab" data-toggle="tab" href="#scale" role="tab"
-                                aria-controls="scale" aria-selected="true">Unlimited Features</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-7 col-md-7">
-                    <div class="tab-content software_service_tab_content">
-                        <div class="tab-pane fade show active" id="de" role="tabpanel" aria-labelledby="de-tab">
-                            <div class="row">
-                                <div class="tab_img w-100 h-100">
-                                    <img class="img-fluid" src="img/privacy-animate.svg" alt="Image Privacy">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="tab-pane fade" id="saas" role="tabpanel" aria-labelledby="saas-tab">
-                            <div class="row">
-                                <div class="tab_img w-100 h-100">
-                                    <img class="img-fluid" src="img/mobile-encryption-animate.svg"
-                                        alt="groupINapp encryption">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="tab-pane fade" id="ma" role="tabpanel" aria-labelledby="ma-tab">
-                            <div class="row">
-                                <div class="tab_img w-100 h-100">
-                                    <img class="img-fluid" src="img/transparency-animate.svg" alt="Progress">
-                                    <!-- <div class="inprogress">We're working to get this finished quickly</div> -->
-                                </div>
-                            </div>
-                        </div>
-                        <div class="tab-pane fade" id="secure" role="tabpanel" aria-labelledby="secure-tab">
-                            <div class="row">
-                                <div class="tab_img w-100 h-100">
-                                    <img class="img-fluid" src="img/memory-storage-animate.svg"
-                                        alt="groupIN data storage">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="tab-pane fade" id="scale" role="tabpanel" aria-labelledby="scale-tab">
-                            <div class="row">
-                                <div class="tab_img w-100 h-100">
-                                    <img class="img-fluid" src="img/unlimited.svg" alt="unlimited">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section><!--/. content-section -->
-    <section id="screenshots" class="screenshot-section pos-rel pt-1 pt-md-5">
-        <div class="right-pattern"></div>
-        <div class="container wow fadeInUp" data-wow-delay="300ms">
-            <div class="row">
-                <div class="col-12">
-                    <div class="section-heading text-center mb-40">
-                        <h2>What is GroupIN?</h2>
-                        <p>Distance doesn't matter, you can make successful conversations with Clients & maintain your
-                            corporate ethos with the support of GroupIN.
-                        </p>
-                    </div>
-                </div>
-                <div class="col-lg-10 offset-lg-1">
-
-                    <div class="product-video">
-                        <iframe poster="img/thumbnail.jpg"
-                            src="https://www.youtube.com/embed/D2B0nipEnsY?rel=0&amp;showinfo=0" frameborder="0" ;=""
-                            encrypted-media"="" allowfullscreen=""></iframe>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section><!--/. screenshot-section -->
-
-    <section class="content-section pt-1 pt-md-5">
-        <div class="container">
             <div class="row align-items-center">
-                <div class="col-md-6 xs-padding">
-                    <div class="content-info mb-0 mt-0 mt-2 border-0 wow fadeInLeft" data-wow-delay="300ms">
-                        <img src="img/admin-security.svg" alt="img">
+
+                <div class="col-lg-6 z-index-2 wow fadeInLeft" data-wow-delay="200ms">
+                    <div class="feature-trigger-list pe-lg-4">
+
+                        <div class="feature-trigger active" onclick="activateOrbitFeature(0)" data-target="0">
+                            <div class="trigger-progress-bar"></div>
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="trigger-icon bg-primary-light text-primary"><i class="fas fa-robot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="fw-bold text-dark mb-2" style="font-size: 1.1rem;">AI Automation Tool
+                                    </h4>
+                                    <p class="text-muted mb-0 font-sm">Deploy intelligent chatbots to handle customer
+                                        queries, automate responses, and qualify leads 24/7 without requiring human
+                                        intervention.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feature-trigger" onclick="activateOrbitFeature(1)" data-target="1">
+                            <div class="trigger-progress-bar"></div>
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="trigger-icon bg-purple-light text-purple"><i
+                                        class="fas fa-shopping-cart"></i></div>
+                                <div>
+                                    <h4 class="fw-bold text-dark mb-2" style="font-size: 1.1rem;">Chat Broadcast with
+                                        Shopping Cart</h4>
+                                    <p class="text-muted mb-0 font-sm">Enable instant product sharing to thousands of
+                                        customers. Browse items, view details, and add to cart directly within the chat
+                                        interface.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feature-trigger" onclick="activateOrbitFeature(2)" data-target="2">
+                            <div class="trigger-progress-bar"></div>
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="trigger-icon bg-info-light text-info"><i class="fas fa-concierge-bell"></i>
+                                </div>
+                                <div>
+                                    <h4 class="fw-bold text-dark mb-2" style="font-size: 1.1rem;">Service Booking with
+                                        Payments</h4>
+                                    <p class="text-muted mb-0 font-sm">Streamline appointments for salons, repairs, and
+                                        consulting. Share dynamic service options, let customers select, and collect
+                                        instant UPI payments.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="feature-trigger" onclick="activateOrbitFeature(3)" data-target="3">
+                            <div class="trigger-progress-bar"></div>
+                            <div class="d-flex gap-3 align-items-start">
+                                <div class="trigger-icon bg-warning-light text-warning"><i
+                                        class="fas fa-calendar-alt"></i></div>
+                                <div>
+                                    <h4 class="fw-bold text-dark mb-2" style="font-size: 1.1rem;">Calendar Booking with
+                                        Payments</h4>
+                                    <p class="text-muted mb-0 font-sm">Integrates professional scheduling. Share your
+                                        calendar, allow clients to select available slots, and process booking fees
+                                        securely in one flow.</p>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
-                <div class="col-md-6 xs-padding">
-                    <div class="content-info mt-0 wow fadeInRight" data-wow-delay="300ms">
-                        <h2>Admin Policy &amp; <br> Spam Control </h2>
-                        <p class="text-justify">Anyone who joins GroupIN is obliged to sign a digital policy that
-                            contains all the rules and regulations on security and privacy. </p>
-                        <a class="default-btn" href="#download-app-section">Get Started<span></span></a>
+
+                <div class="col-lg-6 text-center position-relative mt-5 mt-lg-0 wow fadeInRight" data-wow-delay="300ms">
+                    <div class="orbital-hub-wrapper">
+
+                        <div class="central-device">
+                            <div class="device-glow"></div>
+                            <img src="img/screens/3.png" alt="AI Automation" class="hub-screen active-screen"
+                                id="hub-screen-0">
+                            <img src="img/screens/2.png" alt="Retail Broadcast" class="hub-screen" id="hub-screen-1">
+                            <img src="img/screens/image (1).png" alt="Service Booking" class="hub-screen"
+                                id="hub-screen-2">
+                            <img src="img/screens/9.jpeg.png" alt="Calendar Booking" class="hub-screen"
+                                id="hub-screen-3">
+                        </div>
+
+                        <div class="orbit-layer">
+                            <div class="orbit-pill pill-tl" data-link="2,3"><i
+                                    class="fas fa-hospital-user text-info"></i> Healthcare</div>
+                            <div class="orbit-pill pill-ml" data-link="0,2,3"><i
+                                    class="fas fa-chalkboard-teacher text-primary"></i> Education</div>
+                            <div class="orbit-pill pill-bl" data-link="1,3"><i class="fas fa-vote-yea text-success"></i>
+                                Election</div>
+
+                            <div class="orbit-pill pill-tr" data-link="0,1"><i class="fas fa-users text-purple"></i>
+                                Communities</div>
+                            <div class="orbit-pill pill-mr" data-link="0,1"><i
+                                    class="fas fa-shopping-bag text-danger"></i> Retail</div>
+                            <div class="orbit-pill pill-br" data-link="0,1,2,3"><i class="fas fa-code text-dark"></i>
+                                API Integration</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!--/. content-section -->
+
+    <section class="gmi-theater-section py-5 position-relative" id="live-action">
+
+        <div class="gmi-topo-grid"></div>
+        <div class="gmi-noise-overlay"></div>
+
+        <div class="gmi-cursor-glow"></div>
+
+        <div class="gmi-ambient-bleed bleed-1"></div>
+        <div class="gmi-ambient-bleed bleed-2"></div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+
+            <div class="row justify-content-center mb-5 pb-4">
+                <div class="col-lg-8 text-center wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge-live mb-4 pulse-live">
+                        <span class="live-dot"></span> Live Interface
+                    </span>
+                    <h2 class="display-4 fw-bold text-dark mb-3" style="letter-spacing: -1.5px;">
+                        See the <span class="groupin-gradient-text">Speed.</span> Feel the <span
+                            class="groupin-gradient-text">Flow.</span>
+                    </h2>
+                    <p class="lead text-muted mx-auto" style="max-width: 650px; font-size: 1.15rem; line-height: 1.7;">
+                        Experience Fast and Friendly Communication with Groupinapp's Real-Time Engine!
+                    </p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center wow fadeInUp" data-wow-delay="300ms">
+                <div class="col-12 d-flex justify-content-center perspective-stage">
+
+                    <div class="gmi-phone-rig">
+
+                        <div class="gmi-titanium-frame">
+
+                            <div class="device-hardware-notch">
+                                <div class="notch-camera"></div>
+                                <div class="notch-speaker"></div>
+                            </div>
+
+                            <div class="gmi-screen-glare"></div>
+
+                            <video src="img/screens/Video.mp4" class="gmi-screen-video" autoplay loop muted playsinline>
+                            </video>
+
+                        </div>
+
+                        <div class="gmi-glass-badge badge-left">
+                            <div class="badge-glow bg-warning"></div>
+                            <i class="fas fa-bolt text-warning me-2"></i> Instant Sync
+                        </div>
+                        <div class="gmi-glass-badge badge-right">
+                            <div class="badge-glow bg-success"></div>
+                            <i class="fas fa-check-double text-success me-2"></i> 100% Delivered
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!--/. content-section -->
+
+    <section class="premium-grid-features py-5 position-relative" id="features">
+        <div class="noise-overlay"></div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 2;">
+
+            <div class="row mb-5 pb-3 justify-content-center">
+                <div class="col-lg-8 text-center wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge mb-3">
+                        <i class="fas fa-layer-group me-2" style="color: #8b5cf6;"></i>The Complete Arsenal
+                    </span>
+                    <h2 class="display-4 fw-bold text-dark mb-3" style="letter-spacing: -1.5px;">
+                        Built for <span class="groupin-gradient-text">Scale & Speed.</span>
+                    </h2>
+                    <p class="lead text-muted mx-auto" style="max-width: 700px; font-size: 1.15rem;">
+                        Everything you need to broadcast, engage, sell, and manage your community—all packed into one
+                        lightning-fast platform.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="100ms">
+                    <div class="feature-glow-card h-100" onclick="window.openFeatureModal(this)"
+                        data-title="Omnichannel Broadcast"
+                        data-desc="Reach tens of millions instantly. Send targeted messages with guaranteed delivery, read receipts, and impenetrable security. Perfect for announcements and marketing campaigns."
+                        data-image="img/screens/broadcast.png">
+                        <div class="card-inner">
+                            <div class="icon-wrapper bg-purple-light text-purple mb-4"><i class="fas fa-bullhorn"></i>
+                            </div>
+                            <h3 class="fw-bold text-dark mb-3" style="font-size: 1.35rem;">Omnichannel Broadcast</h3>
+                            <p class="text-muted mb-4" style="line-height: 1.7;">Reach tens of millions instantly. Send
+                                targeted messages with guaranteed delivery...</p>
+                            <div class="card-footer-link">
+                                <span class="text-purple fw-bold fs-6">Explore Broadcast</span>
+                                <i class="fas fa-arrow-right slide-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="200ms">
+                    <div class="feature-glow-card h-100" onclick="window.openFeatureModal(this)"
+                        data-title="In-Chat E-Commerce"
+                        data-desc="Upload your catalog and manage inventory seamlessly. Let your customers browse products, select variants, and add to cart without ever leaving the conversation flow."
+                        data-image="img/screens/5.png">
+                        <div class="card-inner">
+                            <div class="icon-wrapper bg-success-light text-success mb-4"><i class="fas fa-store"></i>
+                            </div>
+                            <h3 class="fw-bold text-dark mb-3" style="font-size: 1.35rem;">In-Chat E-Commerce</h3>
+                            <p class="text-muted mb-4" style="line-height: 1.7;">Upload your catalog and manage
+                                inventory. Let customers browse, select variants...</p>
+                            <div class="card-footer-link">
+                                <span class="text-success fw-bold fs-6">View Commerce</span>
+                                <i class="fas fa-arrow-right slide-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="300ms">
+                    <div class="feature-glow-card h-100" onclick="window.openFeatureModal(this)"
+                        data-title="Instant UPI Payments"
+                        data-desc="Collect payments flawlessly with GroupIN Pay. Secure, lightning-fast, and integrated directly into your checkout flow. No more redirecting users to external payment gateways."
+                        data-image="img/screens/2.png">
+                        <div class="card-inner">
+                            <div class="icon-wrapper bg-info-light text-info mb-4"><i class="fas fa-wallet"></i></div>
+                            <h3 class="fw-bold text-dark mb-3" style="font-size: 1.35rem;">Instant UPI Payments</h3>
+                            <p class="text-muted mb-4" style="line-height: 1.7;">Collect payments seamlessly with
+                                GroupIN Pay. Secure, lightning-fast, and integrated...</p>
+                            <div class="card-footer-link">
+                                <span class="text-info fw-bold fs-6">See Payments</span>
+                                <i class="fas fa-arrow-right slide-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="400ms">
+                    <div class="feature-glow-card h-100" onclick="window.openFeatureModal(this)"
+                        data-title="Automated Booking"
+                        data-desc="Allow clients to book services, salon appointments, or consultations directly through intelligent, automated chat flows. Auto-syncs with your calendar to prevent double bookings."
+                        data-image="img/screens/9.jpeg.png">
+                        <div class="card-inner">
+                            <div class="icon-wrapper bg-warning-light text-warning mb-4"><i
+                                    class="fas fa-calendar-check"></i></div>
+                            <h3 class="fw-bold text-dark mb-3" style="font-size: 1.35rem;">Automated Booking</h3>
+                            <p class="text-muted mb-4" style="line-height: 1.7;">Allow clients to book services, salon
+                                appointments, or consultations directly through...</p>
+                            <div class="card-footer-link">
+                                <span class="text-warning fw-bold fs-6">Explore Booking</span>
+                                <i class="fas fa-arrow-right slide-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="500ms">
+                    <div class="feature-glow-card h-100" onclick="window.openFeatureModal(this)"
+                        data-title="Community Management"
+                        data-desc="Build thriving private or public communities. Empower your team with advanced admin controls, strict moderation tools, and hierarchical permissions to keep your corporate ethos intact."
+                        data-image="img/screens/4.png">
+                        <div class="card-inner">
+                            <div class="icon-wrapper bg-primary-light text-primary mb-4"><i
+                                    class="fas fa-users-cog"></i></div>
+                            <h3 class="fw-bold text-dark mb-3" style="font-size: 1.35rem;">Community Management</h3>
+                            <p class="text-muted mb-4" style="line-height: 1.7;">Build thriving private or public
+                                communities. Empower your team with advanced admin...</p>
+                            <div class="card-footer-link">
+                                <span class="text-primary fw-bold fs-6">Manage Groups</span>
+                                <i class="fas fa-arrow-right slide-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="600ms">
+                    <div class="feature-glow-card h-100" onclick="window.openFeatureModal(this)"
+                        data-title="Developer APIs"
+                        data-desc="Connect GroupIN to your existing CRM, ERP, or marketing software with our robust, well-documented API and webhooks. Scale your business operations without friction."
+                        data-image="img/screens/3.png">
+                        <div class="card-inner">
+                            <div class="icon-wrapper bg-dark text-white mb-4" style="background: #1e293b !important;"><i
+                                    class="fas fa-code"></i></div>
+                            <h3 class="fw-bold text-dark mb-3" style="font-size: 1.35rem;">Developer APIs</h3>
+                            <p class="text-muted mb-4" style="line-height: 1.7;">Connect GroupIN.App to your existing
+                                CRM,
+                                ERP, or marketing software with our robust...</p>
+                            <div class="card-footer-link">
+                                <span class="text-dark fw-bold fs-6">View Docs</span>
+                                <i class="fas fa-arrow-right slide-arrow"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <div class="premium-modal-overlay" id="featureModalOverlay">
+        <div class="premium-modal-box out-of-box-modal">
+            <button class="modal-close-btn" onclick="window.closeFeatureModal()"><i class="fas fa-times"></i></button>
+
+            <div class="row g-0 h-100 align-items-center">
+                <div class="col-md-5 modal-studio-col d-flex align-items-center justify-content-center">
+                    <div class="studio-noise"></div>
+                    <div class="studio-ring ring-inner"></div>
+                    <div class="studio-ring ring-outer"></div>
+                    <img src="" id="modalDynamicImg" class="modal-breakout-phone" alt="Feature Showcase">
+                </div>
+
+                <div class="col-md-7 modal-text-col p-5">
+                    <div class="pe-lg-4">
+                        <span class="badge modal-premium-badge mb-4">
+                            <i class="fas fa-star me-2"></i>Feature Spotlight
+                        </span>
+                        <h2 id="modalDynamicTitle" class="display-5 fw-bold text-dark mb-4"
+                            style="letter-spacing: -1.5px;"></h2>
+                        <p id="modalDynamicDesc" class="text-muted fs-5 mb-5" style="line-height: 1.8;"></p>
+
+                        <div class="d-flex align-items-center gap-4 flex-wrap">
+                            <a href="https://groupin.app/contact.html" class="btn btn-primary premium-action-btn">
+                                Talk to Expert <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
+                            <span class="text-muted fw-medium" style="font-size: 0.95rem;">
+                                <i class="fas fa-shield-alt text-success me-2"></i>Enterprise Grade Security
+                            </span>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </section><!--/. content-section -->
-    <div id="faq" class="pt-5">
-        <section class="faq-section pt-5 pt-md-5 pb-5 pb-lg-5 bg-grey mb-5 index-faq">
-            <div class="overlay-shape-left"></div>
-            <div class="overlay-shape-right"></div>
-            <div class="container">
-                <div class="faq-wrap row">
-                    <div class="col-lg-5 sm-padding text-center text-lg-left">
-                        <div class="content-info mt-0 wow fadeInRight" data-wow-delay="300ms">
-                            <h2>Frequently Asked Question!</h2>
-                            <p>Get all your queries and concerns resolved with GroupIN FAQs.</p>
-                            <a class="default-btn" href="faqs.html">More<span></span></a>
+    </div>
+    <!--/. premium-sticky-features -->
+
+    <section class="skds-matrix-section py-5 position-relative" id="web-ecosystem">
+        <div class="skds-matrix-bg"></div>
+        <div class="skds-matrix-glow glow-left"></div>
+        <div class="skds-matrix-glow glow-right"></div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+
+            <div class="row justify-content-center mb-5 pb-2">
+                <div class="col-lg-8 text-center wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge mb-3">
+                        <i class="fas fa-laptop-code me-2" style="color: #8b5cf6;"></i>Web & Developer Suite
+                    </span>
+                    <h2 class="display-4 fw-bold text-dark mb-3" style="letter-spacing: -1.5px;">
+                        The Ultimate <span class="groupin-gradient-text">Control Deck.</span>
+                    </h2>
+                    <p class="lead text-muted mx-auto" style="max-width: 700px; font-size: 1.15rem;">
+                        Manage millions of users from our cinematic desktop dashboard, or plug GroupIN.App directly into
+                        your stack using our enterprise-grade Developer APIs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center wow fadeInUp" data-wow-delay="200ms">
+                <div class="col-lg-10">
+                    <div class="skds-laptop-stage">
+                        <div class="skds-laptop-screen">
+                            <div class="skds-laptop-camera"></div>
+                            <div class="skds-video-embed">
+                                <iframe
+                                    src="https://www.youtube.com/embed/D2B0nipEnsY?rel=0&showinfo=0&modestbranding=1"
+                                    title="GroupIN Overview" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe>
+                            </div>
                         </div>
-                    </div>
-                    <div class="col-lg-7 sm-padding">
-                        <div id="accordion" role="tablist">
-                            <div class="acc-item active-acc">
-                                <h5 id="faq1"><a data-toggle="collapse" href="#collapse1" aria-expanded="true"
-                                        aria-controls="collapse1" class=""> How do I install GroupIN?</a></h5>
-                                <div id="collapse1" class="collapse show" role="tabpanel" aria-labelledby="faq1"
-                                    data-parent="#accordion">
-                                    <div class="card-body">
-                                        GroupIN is going to be available on IOS & Android through the respective app
-                                        stores. Apple Appstore & Google Playstore.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="acc-item">
-                                <h5 id="faq2"><a class="collapsed" data-toggle="collapse" href="#collapse2"
-                                        aria-expanded="false" aria-controls="collapse2"> Does my contact need GroupIN?
-                                    </a></h5>
-                                <div id="collapse2" class="collapse" role="tabpanel" aria-labelledby="faq2"
-                                    data-parent="#accordion">
-                                    <div class="card-body">
-                                        Yes, both of you needs to be on GroupIN application to communicate.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="acc-item">
-                                <h5 id="faq3"><a class="collapsed" data-toggle="collapse" href="#collapse3"
-                                        aria-expanded="false" aria-controls="collapse3"> Can I use GroupIN for work?
-                                    </a></h5>
-                                <div id="collapse3" class="collapse" role="tabpanel" aria-labelledby="faq3"
-                                    data-parent="#accordion">
-                                    <div class="card-body">
-                                        Absolutely, you can use GroupIN application for work too. In fact, you and your
-                                        company can use GroupIN application on Android or iOS. However, each phone must
-                                        registered with individual number as these cannot be shared with others.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="acc-item">
-                                <h5 id="faq4"><a class="collapsed" data-toggle="collapse" href="#collapse4"
-                                        aria-expanded="false" aria-controls="collapse4"> How to verify ?</a></h5>
-                                <div id="collapse4" class="collapse" role="tabpanel" aria-labelledby="faq4"
-                                    data-parent="#accordion">
-                                    <div class="card-body">
-                                        <ul style="list-style: disc;">
-                                            <li>
-                                                Enter your phone number.
-                                                <ul style="list-style: circle; padding-left: 1rem;">
-                                                    <li>
-                                                        Choose your country from the drop-down list. This will
-                                                        automatically fill your country code on the left.
-                                                    </li>
-                                                    <li>
-                                                        Enter your phone number in the box on the right. Don't put any 0
-                                                        before your phone number.
-                                                    </li>
-                                                </ul>
-                                            </li>
-                                            <li>Tap submit to request a code.</li>
-                                            <li>Enter the 4-digit code you receive via SMS.</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="acc-item">
-                                <h5 id="faq5"><a class="collapsed" data-toggle="collapse" href="#collapse5"
-                                        aria-expanded="false" aria-controls="collapse5"> If you didn't receive the
-                                        4-digit code by SMS? </a></h5>
-                                <div id="collapse5" class="collapse" role="tabpanel" aria-labelledby="faq5"
-                                    data-parent="#accordion">
-                                    <div class="card-body">
-                                        <ul style="list-style: disc;">
-                                            <li>
-                                                Wait for the progress bar to finish and retry. The wait may take up to
-                                                30 seconds.
-                                            </li>
-                                            <li>
-                                                Don't guess the code, or you will be locked out for a period of time.
-                                            </li>
-                                            <li>
-                                                If the timer runs out before you receive the code, an option will appear
-                                                to Choose the <strong>Resend OTP</strong> option it will send you a new
-                                                OTP and it will valid until 30 seconds.
-                                            </li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
+                        <div class="skds-laptop-base">
+                            <div class="skds-laptop-notch"></div>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
-    </div>
+
+            <div class="row skds-matrix-grid wow fadeInUp" data-wow-delay="400ms">
+
+                <div class="col-lg-4">
+                    <div class="skds-matrix-card">
+                        <div class="skds-card-glow bg-purple-glow"></div>
+                        <div class="skds-matrix-icon text-purple">
+                            <i class="fas fa-keyboard"></i>
+                        </div>
+                        <h4 class="fw-bold text-dark mb-3">Power Shortcuts</h4>
+                        <p class="text-muted mb-0" style="line-height: 1.7;">Navigate chats, trigger broadcasts, and
+                            process bulk orders instantly with pro-level desktop keyboard shortcuts.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="skds-matrix-card center-card">
+                        <div class="skds-card-glow bg-dark-glow"></div>
+                        <div class="skds-matrix-icon text-dark" style="background: #f1f5f9;">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4 class="fw-bold text-dark mb-3">REST APIs & Webhooks</h4>
+                        <p class="text-muted mb-0" style="line-height: 1.7;">Connect GroupIN.App to your existing CRM,
+                            ERP,
+                            or marketing software. Trigger actions and sync data in real-time.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="skds-matrix-card">
+                        <div class="skds-card-glow bg-success-glow"></div>
+                        <div class="skds-matrix-icon text-success" style="background: #dcfce7;">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 class="fw-bold text-dark mb-3">Enterprise Security</h4>
+                        <p class="text-muted mb-0" style="line-height: 1.7;">End-to-end encryption, API key rotation,
+                            and strict role-based access controls to keep corporate data locked down.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!--/. Youtube Screen -->
+
+    <section class="gmi-pillars-section py-5 position-relative" id="core-values">
+        <div class="gmi-live-bg-orb orb-1"></div>
+        <div class="gmi-live-bg-orb orb-2"></div>
+        <div class="gmi-light-grid"></div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+
+            <div class="row justify-content-center mb-5 pb-4">
+                <div class="col-lg-8 text-center wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge mb-3">
+                        <i class="fas fa-gem me-2" style="color: #8b5cf6;"></i>The Foundation
+                    </span>
+                    <h2 class="display-4 fw-bold text-dark mb-3" style="letter-spacing: -1.5px;">
+                        GroupIN <span class="groupin-gradient-text">Core Values.</span>
+                    </h2>
+                    <p class="lead text-muted mx-auto" style="max-width: 650px; font-size: 1.15rem; line-height: 1.7;">
+                        An unexpected focus on privacy, combined with all of the features you expect. We believe your
+                        data belongs to you.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center wow fadeInUp" data-wow-delay="300ms">
+                <div class="col-12">
+                    <div class="gmi-pillars-stage">
+
+                        <div class="gmi-pillar">
+                            <div class="gmi-pillar-collapsed">
+                                <div class="gmi-pillar-number text-purple">01</div>
+                                <div class="gmi-pillar-title">Absolute Privacy</div>
+                            </div>
+                            <div class="gmi-pillar-expanded">
+                                <div class="gmi-pillar-content">
+                                    <div class="gmi-pillar-icon text-purple bg-purple-light"><i
+                                            class="fas fa-user-shield"></i></div>
+                                    <h3 class="fw-bold text-dark mb-3">Absolute Privacy</h3>
+                                    <p class="text-muted">We believe your data belongs to you. No tracking, no
+                                        compromises, just seamless communication built on absolute trust.</p>
+                                </div>
+                                <div class="gmi-visual-stage">
+                                    <div class="gmi-3d-phone phone-purple">
+                                        <div class="ui-header"></div>
+                                        <div class="ui-icon-center text-purple"><i class="fas fa-fingerprint"></i></div>
+                                        <div class="ui-line pulse-line" style="width: 80%"></div>
+                                        <div class="ui-line pulse-line" style="width: 60%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-pillar">
+                            <div class="gmi-pillar-collapsed">
+                                <div class="gmi-pillar-number text-success">02</div>
+                                <div class="gmi-pillar-title">Encryption</div>
+                            </div>
+                            <div class="gmi-pillar-expanded">
+                                <div class="gmi-pillar-content">
+                                    <div class="gmi-pillar-icon text-success bg-success-light"><i
+                                            class="fas fa-lock"></i></div>
+                                    <h3 class="fw-bold text-dark mb-3">End-to-End Encryption</h3>
+                                    <p class="text-muted">Military-grade encryption ensures that your conversations,
+                                        files, and transactions remain strictly between you and your team.</p>
+                                </div>
+                                <div class="gmi-visual-stage">
+                                    <div class="gmi-3d-phone phone-success">
+                                        <div class="ui-header"></div>
+                                        <div class="ui-icon-center text-success"><i class="fas fa-key"></i></div>
+                                        <div class="ui-line pulse-line" style="width: 90%"></div>
+                                        <div class="ui-line pulse-line" style="width: 50%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-pillar">
+                            <div class="gmi-pillar-collapsed">
+                                <div class="gmi-pillar-number text-info">03</div>
+                                <div class="gmi-pillar-title">Transparency</div>
+                            </div>
+                            <div class="gmi-pillar-expanded">
+                                <div class="gmi-pillar-content">
+                                    <div class="gmi-pillar-icon text-info bg-info-light"><i class="fas fa-eye"></i>
+                                    </div>
+                                    <h3 class="fw-bold text-dark mb-3">Fully Transparent</h3>
+                                    <p class="text-muted">Open standards and clear policies. You will always know
+                                        exactly how the GroupIN.App ecosystem operates without hidden agendas.</p>
+                                </div>
+                                <div class="gmi-visual-stage">
+                                    <div class="gmi-3d-phone phone-info">
+                                        <div class="ui-header"></div>
+                                        <div class="ui-icon-center text-info"><i class="fas fa-code-branch"></i></div>
+                                        <div class="ui-line pulse-line" style="width: 70%"></div>
+                                        <div class="ui-line pulse-line" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-pillar">
+                            <div class="gmi-pillar-collapsed">
+                                <div class="gmi-pillar-number text-warning">04</div>
+                                <div class="gmi-pillar-title">No Data Stored</div>
+                            </div>
+                            <div class="gmi-pillar-expanded">
+                                <div class="gmi-pillar-content">
+                                    <div class="gmi-pillar-icon text-warning bg-warning-light"><i
+                                            class="fas fa-server"></i></div>
+                                    <h3 class="fw-bold text-dark mb-3">Zero Trace Storage</h3>
+                                    <p class="text-muted">Your sensitive information isn't hoarded on our servers. What
+                                        happens in your group stays in your group, period.</p>
+                                </div>
+                                <div class="gmi-visual-stage">
+                                    <div class="gmi-3d-phone phone-warning">
+                                        <div class="ui-header"></div>
+                                        <div class="ui-icon-center text-warning"><i class="fas fa-database"></i></div>
+                                        <div class="ui-line pulse-line" style="width: 40%"></div>
+                                        <div class="ui-line pulse-line" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-pillar">
+                            <div class="gmi-pillar-collapsed">
+                                <div class="gmi-pillar-number text-pink">05</div>
+                                <div class="gmi-pillar-title">Unlimited</div>
+                            </div>
+                            <div class="gmi-pillar-expanded">
+                                <div class="gmi-pillar-content">
+                                    <div class="gmi-pillar-icon text-pink bg-pink-light"><i class="fas fa-rocket"></i>
+                                    </div>
+                                    <h3 class="fw-bold text-dark mb-3">Uncapped Potential</h3>
+                                    <p class="text-muted">Scale without limits. Enjoy unrestricted access to
+                                        enterprise-grade features built to handle massive, rapid growth.</p>
+                                </div>
+                                <div class="gmi-visual-stage">
+                                    <div class="gmi-3d-phone phone-pink">
+                                        <div class="ui-header"></div>
+                                        <div class="ui-icon-center text-pink"><i class="fas fa-chart-line"></i></div>
+                                        <div class="ui-line pulse-line" style="width: 100%"></div>
+                                        <div class="ui-line pulse-line" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!--/. gp-core-section -->
+
+    <section class="gmi-admin-section py-5 position-relative" id="admin-policy">
+        <div class="gmi-light-grid"></div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6 wow fadeInLeft" data-wow-delay="100ms">
+                    <div class="gmi-security-stage">
+
+                        <div class="gmi-radar-wrapper">
+                            <div class="gmi-radar-sweep"></div>
+                            <div class="gmi-radar-grid"></div>
+                        </div>
+
+                        <div class="gmi-shield-core">
+                            <div class="gmi-shield-pulse"></div>
+                            <i class="fas fa-shield-alt gmi-shield-icon"></i>
+                        </div>
+
+                        <div class="gmi-glass-widget widget-tl">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="widget-icon bg-pink-soft text-pink"><i class="fas fa-ban"></i></div>
+                                <div>
+                                    <h6 class="mb-1 fw-bold text-dark">Spam Blocked</h6>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <div class="gmi-pulse-dot bg-pink"></div>
+                                        <span class="text-muted fw-bold" style="font-size: 0.9rem;">24,102
+                                            threats</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-glass-widget widget-br">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="widget-icon bg-success-soft text-success"><i
+                                        class="fas fa-file-signature"></i></div>
+                                <div>
+                                    <h6 class="mb-1 fw-bold text-dark">Digital Policy</h6>
+                                    <span class="text-success fw-bold" style="font-size: 0.9rem;"><i
+                                            class="fas fa-check-circle me-1"></i>Enforced</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-6 ps-lg-5 wow fadeInRight" data-wow-delay="200ms">
+                    <span class="badge premium-badge mb-4">
+                        <i class="fas fa-user-shield me-2" style="color: #8b5cf6;"></i>Enterprise Moderation
+                    </span>
+
+                    <h2 class="display-4 fw-bold text-dark mb-4" style="letter-spacing: -1.5px; line-height: 1.1;">
+                        Admin Policy & <br>
+                        <span class="groupin-gradient-text">Spam Control.</span>
+                    </h2>
+
+                    <p class="lead text-muted mb-5" style="font-size: 1.15rem; line-height: 1.8;">
+                        Anyone who joins GroupIN.App is obliged to sign a digital policy that contains all the rules and
+                        regulations on security and privacy. Keep your community clean, safe, and spam-free
+                        automatically without lifting a finger.
+                    </p>
+
+                    <div class="d-flex align-items-center gap-4 flex-wrap">
+                        <a href="#download-app-section" class="gmi-btn-primary">
+                            Get Started <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                        <div class="gmi-secure-badge">
+                            <i class="fas fa-lock text-success me-2"></i> 256-bit Secure
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!--/. content-section -->
+
+    <section class="gmi-liquid-faq py-5 position-relative" id="faq">
+
+        <div class="gmi-liquid-bg">
+            <div class="gmi-blob blob-purple"></div>
+            <div class="gmi-blob blob-blue"></div>
+        </div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+            <div class="row g-5 align-items-start">
+
+                <div class="col-lg-4 position-relative z-2">
+                    <div class="sticky-top" style="top: 120px;">
+
+                        <div class="wow fadeInLeft" data-wow-delay="100ms">
+                            <span class="badge premium-badge mb-3">
+                                <i class="fas fa-question-circle me-2" style="color: #8b5cf6;"></i> FAQ
+                            </span>
+
+                            <h2 class="display-4 fw-bold text-dark mb-4"
+                                style="letter-spacing: -1.5px; line-height: 1.1;">
+                                Got <span class="groupin-gradient-text">Questions?</span>
+                            </h2>
+
+                            <p class="text-muted mb-5" style="font-size: 1.1rem; line-height: 1.8;">
+                                Everything you need to know about getting started with GroupIN.App. We've got the
+                                answers to
+                                keep you moving fast.
+                            </p>
+                        </div>
+
+                        <div class="gmi-support-console wow fadeInUp" data-wow-delay="300ms">
+                            <div class="gmi-console-inner">
+                                <div class="d-flex align-items-center justify-content-between mb-4">
+                                    <div class="gmi-avatar-group">
+                                        <div class="gmi-avatar"><img src="https://i.pravatar.cc/100?img=47"
+                                                alt="Support Agent"></div>
+                                        <div class="gmi-avatar"><img src="https://i.pravatar.cc/100?img=32"
+                                                alt="Support Agent"></div>
+                                        <div class="gmi-avatar"><img src="https://i.pravatar.cc/100?img=12"
+                                                alt="Support Agent"></div>
+                                    </div>
+                                    <div class="gmi-live-status">
+                                        <div class="status-pulse"></div> Online
+                                    </div>
+                                </div>
+                                <h5 class="fw-bold text-dark mb-2">Still need help?</h5>
+                                <p class="text-muted mb-4" style="font-size: 0.95rem;">Our engineering and support team
+                                    is ready to assist you.</p>
+                                <a href="#" class="gmi-console-btn">Chat with us <i
+                                        class="fas fa-arrow-right ms-2"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-8 position-relative z-2 wow fadeInRight" data-wow-delay="200ms">
+                    <div class="gmi-shift-accordion" id="gmi-accordion">
+
+                        <div class="gmi-shift-item">
+                            <a class="gmi-shift-header" data-toggle="collapse" href="#collapse1" aria-expanded="true"
+                                aria-controls="collapse1">
+                                <span class="gmi-question-text">How do I install GroupIN.App?</span>
+                                <div class="gmi-shift-icon"><i class="fas fa-chevron-down"></i></div>
+                            </a>
+                            <div id="collapse1" class="collapse show" data-parent="#gmi-accordion">
+                                <div class="gmi-shift-body">
+                                    <p>GroupIN.App is going to be available on iOS & Android through their respective
+                                        app
+                                        stores: Apple App Store & Google Play Store. A web version is also available for
+                                        desktop command.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-shift-item">
+                            <a class="gmi-shift-header collapsed" data-toggle="collapse" href="#collapse2"
+                                aria-expanded="false" aria-controls="collapse2">
+                                <span class="gmi-question-text">Does my contact need GroupIN.App?</span>
+                                <div class="gmi-shift-icon"><i class="fas fa-chevron-down"></i></div>
+                            </a>
+                            <div id="collapse2" class="collapse" data-parent="#gmi-accordion">
+                                <div class="gmi-shift-body">
+                                    <p>Yes, both of you need to be on the GroupIN.App application to communicate
+                                        securely.
+                                        This ensures that all conversations benefit from our end-to-end encryption and
+                                        zero-trace storage ecosystem.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-shift-item">
+                            <a class="gmi-shift-header collapsed" data-toggle="collapse" href="#collapse3"
+                                aria-expanded="false" aria-controls="collapse3">
+                                <span class="gmi-question-text">Can I use GroupIN.App for work?</span>
+                                <div class="gmi-shift-icon"><i class="fas fa-chevron-down"></i></div>
+                            </a>
+                            <div id="collapse3" class="collapse" data-parent="#gmi-accordion">
+                                <div class="gmi-shift-body">
+                                    <p>Absolutely, you can use the GroupIN.App application for work. In fact, our
+                                        advanced
+                                        admin controls and API webhooks are built specifically for enterprise teams.
+                                        However, each phone must be registered with an individual number as these cannot
+                                        be shared.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-shift-item">
+                            <a class="gmi-shift-header collapsed" data-toggle="collapse" href="#collapse4"
+                                aria-expanded="false" aria-controls="collapse4">
+                                <span class="gmi-question-text">How do I verify my account?</span>
+                                <div class="gmi-shift-icon"><i class="fas fa-chevron-down"></i></div>
+                            </a>
+                            <div id="collapse4" class="collapse" data-parent="#gmi-accordion">
+                                <div class="gmi-shift-body">
+                                    <ul class="gmi-answer-list">
+                                        <li>Enter your phone number.
+                                            <ul>
+                                                <li>Choose your country from the drop-down list. This automatically
+                                                    fills your country code.</li>
+                                                <li>Enter your phone number in the box on the right. Do not put a 0
+                                                    before your phone number.</li>
+                                            </ul>
+                                        </li>
+                                        <li>Tap submit to request a code.</li>
+                                        <li>Enter the 4-digit code you receive via SMS.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gmi-shift-item">
+                            <a class="gmi-shift-header collapsed" data-toggle="collapse" href="#collapse5"
+                                aria-expanded="false" aria-controls="collapse5">
+                                <span class="gmi-question-text">What if I didn't receive the 4-digit SMS code?</span>
+                                <div class="gmi-shift-icon"><i class="fas fa-chevron-down"></i></div>
+                            </a>
+                            <div id="collapse5" class="collapse" data-parent="#gmi-accordion">
+                                <div class="gmi-shift-body">
+                                    <ul class="gmi-answer-list">
+                                        <li>Wait for the progress bar to finish and retry. The wait may take up to 30
+                                            seconds.</li>
+                                        <li>Don't guess the code, or our security systems will lock you out for a period
+                                            of time.</li>
+                                        <li>If the timer runs out before you receive the code, an option will appear to
+                                            choose the <strong>Resend OTP</strong> option. It will send you a new OTP
+                                            valid for 30 seconds.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
     <!--/. faq-section -->
+
     <!-- <section id="pricing" class="pricing-section">
             <div class="container">
                <div class="row align-items-center">
@@ -1204,109 +1841,193 @@
             </div>
         </section> -->
     <!--/. pricing-section -->
-    <section class="content-section pt-1 pt-md-5">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-6 xs-padding">
-                    <div class="content-info mb-0 mt-0 mt-2 border-0 wow fadeInLeft" data-wow-delay="300ms">
-                        <img class="w-100 h-auto" src="img/Business deal-amico.svg" alt="img">
-                    </div>
-                </div>
-                <div class="col-md-6 xs-padding">
-                    <div class="content-info mt-0 wow fadeInRight" data-wow-delay="300ms">
-                        <h2>Partner with GroupIN</h2>
-                        <p class="text-justify">Join the journey of your business growth with our success through our
-                            partnership programs, that are accustomed with partner benefits for your triumph at GroupIN.
-                        </p>
-                        <a target="_blank" data-scroll="" class="default-btn"
-                            href="https://partners.groupin.app/">Become a Partner<span></span></a>
-                    </div>
+
+    <section class="gmi-prismatic-section py-5 position-relative" id="get-started">
+
+        <div class="gmi-mesh-canvas">
+            <div class="mesh-blob blob-1"></div>
+            <div class="mesh-blob blob-2"></div>
+            <div class="mesh-blob blob-3"></div>
+        </div>
+        <div class="gmi-noise-texture"></div>
+
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+
+            <div class="row mb-5 pb-4">
+                <div class="col-12 text-center wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge mb-3">
+                        <i class="fas fa-gem me-2" style="color: #8b5cf6;"></i>The Next Step
+                    </span>
+                    <h2 class="display-4 fw-bold text-dark mb-3" style="letter-spacing: -1.5px;">
+                        Ready to <span class="groupin-gradient-text">Dive In?</span>
+                    </h2>
+                    <p class="lead text-muted fs-5">Choose your path. The ecosystem is waiting for you.</p>
                 </div>
             </div>
-        </div>
-    </section><!--/. content-section -->
-    <section class="download-section pos-rel pt-lg-0 pt-1 pb-lg-0 pb-4" id="download-app-section">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6 col-md-7 xs-padding pb-0 order-1">
-                    <div class="content-info download-content wow fadeInLeft mb-0 mt-0 pb-0"
-                        style="visibility: visible; animation-name: fadeInLeft;">
-                        <h2 class="mb-20">
-                            Meet Less. Collaborate More!</h2>
-                        <p class="mb-30 text-justify">
-                            If you are looking for the most secure and private messaging app to manage your employees,
-                            work and groups, GroupIN is your one stop solution. Join us today.
-                            <br>
-                            Download Our App
-                        </p>
-                        <div class="btn-group-left">
-                            <a href="https://apps.apple.com/us/app/groupin-app/id1592637390" target="_blank"><img
-                                    class="mt-2 mb-2 mt-lg-0 mb-lg-0" src="img/appstore.png" alt="appstore"></a>
-                            <a href="https://play.google.com/store/apps/details?id=com.groupin" target="_blank"><img
-                                    class="mt-2 mb-2 mt-lg-0 mb-lg-0" src="img/playstore.png" alt="playstore"></a>
+
+            <div class="row g-4 g-lg-5 justify-content-center wow fadeInUp" data-wow-delay="300ms">
+
+                <div class="col-lg-6">
+                    <div class="gmi-glass-card partner-glass">
+                        <div class="glass-content">
+
+                            <div class="d-flex align-items-center gap-3 mb-4">
+                                <div class="glass-icon-box bg-purple-light text-purple">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h3 class="fw-bold text-dark mb-0" style="font-size: 2.2rem; letter-spacing: -1px;">
+                                    Partner with GroupIN</h3>
+                            </div>
+
+                            <p class="text-muted mb-5" style="line-height: 1.8; font-size: 1.15rem;">
+                                Unlock exclusive benefits, priority support, and high-yield revenue streams. Join the
+                                elite network driving the future of communication.
+                            </p>
+
+                            <ul class="gmi-premium-list mb-5">
+                                <li>
+                                    <span class="list-badge bg-purple-light text-purple"><i
+                                            class="fas fa-check"></i></span>
+                                    <span class="list-text">Uncapped Revenue Margins</span>
+                                </li>
+                                <li>
+                                    <span class="list-badge bg-purple-light text-purple"><i
+                                            class="fas fa-check"></i></span>
+                                    <span class="list-text">Priority Engineering Support</span>
+                                </li>
+                                <li>
+                                    <span class="list-badge bg-purple-light text-purple"><i
+                                            class="fas fa-check"></i></span>
+                                    <span class="list-text">Co-branded Marketing Campaigns</span>
+                                </li>
+                            </ul>
+
+                            <a href="https://partners.groupin.app/" target="_blank"
+                                class="gmi-btn-primary w-100 mt-auto">
+                                Apply for Partnership <i class="fas fa-arrow-right ms-2"></i>
+                            </a>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 col-md-5 xs-padding pt-0 order-md-1">
-                    <img class="w-100 h-auto wow fadeInRight" src="img/meet-less-chat-more.svg" alt="img"
-                        style="visibility: visible; animation-name: fadeInRight;">
+
+                <div class="col-lg-6">
+                    <div class="gmi-glass-card app-glass">
+                        <div class="glass-content">
+
+                            <div class="d-flex align-items-center gap-3 mb-4">
+                                <div class="glass-icon-box bg-cyan-light text-cyan">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <h3 class="fw-bold text-dark mb-0" style="font-size: 2.2rem; letter-spacing: -1px;">Get
+                                    The App</h3>
+                            </div>
+
+                            <p class="text-muted mb-5" style="line-height: 1.8; font-size: 1.15rem;">
+                                Meet less. Collaborate more. The most secure messaging platform to manage your
+                                employees, work, and groups seamlessly.
+                            </p>
+
+                            <ul class="gmi-premium-list mb-5">
+                                <li>
+                                    <span class="list-badge bg-cyan-light text-cyan"><i class="fas fa-check"></i></span>
+                                    <span class="list-text">Military-Grade Encryption</span>
+                                </li>
+                                <li>
+                                    <span class="list-badge bg-cyan-light text-cyan"><i class="fas fa-check"></i></span>
+                                    <span class="list-text">Zero-Trace Cloud Storage</span>
+                                </li>
+                                <li>
+                                    <span class="list-badge bg-cyan-light text-cyan"><i class="fas fa-check"></i></span>
+                                    <span class="list-text">Unlimited Group Scaling</span>
+                                </li>
+                            </ul>
+
+                            <div class="gmi-app-grid mt-auto">
+                                <a href="https://apps.apple.com/us/app/groupin-app/id1592637390" target="_blank"
+                                    class="gmi-store-btn-dark">
+                                    <i class="fab fa-apple"></i>
+                                    <div class="text-start">
+                                        <span class="small d-block lh-1 text-white-50">Download on the</span>
+                                        <span class="fw-bold fs-5 lh-1 text-white">App Store</span>
+                                    </div>
+                                </a>
+                                <a href="https://play.google.com/store/apps/details?id=com.groupin" target="_blank"
+                                    class="gmi-store-btn-dark">
+                                    <i class="fab fa-google-play"></i>
+                                    <div class="text-start">
+                                        <span class="small d-block lh-1 text-white-50">GET IT ON</span>
+                                        <span class="fw-bold fs-5 lh-1 text-white">Google Play</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
                 </div>
+
             </div>
         </div>
     </section>
     <!--/. download-section -->
 
-    <!--Clients Section-->
+    <section class="gmi-prism-clients py-5 position-relative" id="clients">
+        <div class="gmi-light-grid"></div>
 
-    <section class="content-section pos-rel half-backgriund mt-3 pt-2 mb-4 mt-2">
-        <div class="container wow fadeInUp" data-wow-delay="300ms">
-            <h2 class="text-center mb-1 mt-3 mb-5">Our Clients </h2>
-            <div class="d-lg-flex justify-content-center align-self-stretch mb-5">
-                <div class="pl-2 pr-2 col-1"></div>
-                <div class="pl-2 pr-2 col">
-                    <div class="team-box mb-4 wow fadeInUp" data-wow-delay="350ms">
-                        <div class="team-img-container orange">
-                            <img src="img/clients/client-1.jpg" alt="" class="img-fluid">
-                        </div>
-                        <!-- <h4>Swapna Kumari</h4> -->
-                        <!-- <h6>Director & HR</h6> -->
-                    </div>
+        <div class="container py-lg-5 position-relative" style="z-index: 5;">
+
+            <div class="row justify-content-center mb-5 pb-4">
+                <div class="col-lg-8 text-center wow fadeInUp" data-wow-delay="100ms">
+                    <span class="badge premium-badge mb-3">
+                        <i class="fas fa-star me-2" style="color: #f59e0b;"></i>Trusted by Experts
+                    </span>
+                    <h2 class="display-4 fw-bold text-dark mb-3" style="letter-spacing: -1.5px;">
+                        Our Valued <span class="groupin-gradient-text">Clients.</span>
+                    </h2>
+                    <p class="lead text-muted mx-auto" style="max-width: 650px; font-size: 1.15rem; line-height: 1.7;">
+                        Join the innovative teams and industry leaders who rely on the GroupIN ecosystem to scale their
+                        communications every single day.
+                    </p>
                 </div>
-                <div class="pl-2 pr-2 col">
-                    <div class="team-box mb-4">
-                        <div class="team-img-container">
-                            <img src="img/clients/client-2.jpg" alt="" class="img-fluid">
-                        </div>
-                        <!-- <h4>Ugender Kumar K </h4> -->
-                        <!-- <h6>CEO</h6> -->
-                    </div>
-                </div>
-                <div class="pl-2 pr-2 col">
-                    <div class="team-box mb-4" data-wow-delay="350ms">
-                        <div class="team-img-container blue">
-                            <img src="img/clients/client-3.jpg" alt="" class="img-fluid">
-                        </div>
-                        <!-- <h4>Dr Nikhilesh Rao V</h4> -->
-                        <!-- <h6>Board Member</h6> -->
-                    </div>
-                </div>
-                <div class="pl-2 pr-2 col">
-                    <div class="team-box mb-4">
-                        <div class="team-img-container see-green">
-                            <img src="img/clients/client-4.jpg" alt="" class="img-fluid">
-                        </div>
-                        <!-- <h4>Dr Raja Mogili A</h4> -->
-                        <!-- <h6>Director</h6> -->
-                    </div>
-                </div>
-                <div class="pl-2 pr-2 col-1"></div>
             </div>
+
+            <div class="gmi-prism-stage wow fadeInUp" data-wow-delay="300ms">
+
+                <div class="gmi-scanner-beam"></div>
+
+                <div class="row g-4 justify-content-center position-relative z-2">
+
+                    <div class="col-6 col-lg-3">
+                        <div class="gmi-prism-card float-1">
+                            <img src="img/clients/client-1.jpg" alt="Client 1">
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="gmi-prism-card float-2">
+                            <img src="img/clients/client-2.jpg" alt="Client 2">
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="gmi-prism-card float-3">
+                            <img src="img/clients/client-3.jpg" alt="Client 3">
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="gmi-prism-card float-4">
+                            <img src="img/clients/client-4.jpg" alt="Client 4">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
         </div>
     </section>
+    <!--/. clients-section -->
 
     <!--Save trees save paper-->
-
-
     <section class="download-section pos-rel pt-lg-0 pt-1 pb-lg-0 pb-4 pbs-5" id="download-app-section">
         <div class="container">
             <div class="row align-items-center" style="padding-bottom: 60px;">
@@ -1357,214 +2078,225 @@
     </section>
 
     <!--footer-section -->
-
-    <footer class="widget-section">
+    <footer class="groupin-footer pt-5 pb-3">
         <div class="container">
-            <div class="row padding" style="padding-bottom: 0px;">
-                <div class="col-lg-4 col-sm-6 sm-padding">
-                    <div class="widget-content">
-                        <a class="foot-logo" href="">
-                            <img style="height: 50px;" src="img/Gin-Logo-White.png" alt="GroupIN">
-                        </a>
-                        <p class="mt-3 mb-3">GroupIN helps you build that <br>work culture even when you are <br>miles
-                            apart.</p>
-                        <ul class="widget-social">
-                            <li><a target="_blank" href="https://www.facebook.com/GroupIn-102458058834311"><i
-                                        class="fab fa-facebook-f"></i></a></li>
-                            <li><a target="_blank" href="https://twitter.com/GroupINInd"><i
-                                        class="fab fa-twitter"></i></a></li>
-                            <li><a target="_blank" href="https://www.instagram.com/groupinind/"><i
-                                        class="fab fa-instagram"></i></a></li>
-                            <li><a target="_blank" href="https://www.linkedin.com/company/groupinind"><i
-                                        class="fab fa-linkedin-in"></i></a></li>
-                        </ul>
-                        <br>
+            <div class="row gy-5 mb-5">
 
+                <div class="col-lg-4 col-md-6 pe-lg-5">
+                    <a class="d-inline-block mb-4" href="#">
+                        <img style="height: 45px;" src="img/logo.png" alt="GroupIN">
+                    </a>
+                    <p class="footer-desc mb-4">
+                        GroupIN.App helps you build an exceptional work culture, keeping your team connected and
+                        collaborating seamlessly, even when miles apart.
+                    </p>
+                    <div class="d-flex gap-3 social-links">
+                        <a target="_blank" href="https://www.facebook.com/GroupIn-102458058834311" class="social-btn"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://twitter.com/GroupINInd" class="social-btn"><i
+                                class="fab fa-twitter"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/groupinind/" class="social-btn"><i
+                                class="fab fa-instagram"></i></a>
+                        <a target="_blank" href="https://www.linkedin.com/company/groupinind" class="social-btn"><i
+                                class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
-                <div class="col-lg-2 col-sm-6 sm-padding">
-                    <div class="widget-content">
-                        <h4>Company</h4>
-                        <ul class="widget-links">
-                            <li><a href="index.html#feature">Features</a></li>
-                            <li><a href="services.html">services</a></li>
-                            <li><a href="team.html">Our Team</a></li>
-                            <li><a href="contact.html">Contact Us</a></li>
-                            <li><a href="https://partners.groupin.app//" target="_blank">Partners</a></li>
-                            <li><a href="careers.html">Careers</a></li>
-                        </ul>
-                    </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-heading">Company</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html#feature">Features</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="https://partners.groupin.app/" target="_blank">Partners</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
                 </div>
-                <div class="col-lg-2 col-sm-6 sm-padding">
-                    <div class="widget-content">
-                        <h4>Corporate Offices</h4>
-                        <ul class="widget-links">
-                            <li><a href="contact.html#office-location"><img class="addressicon"
-                                        src="img/india.png">Indian office</a></li>
-                            <li><a href="contact.html#office-location"><img class="addressicon" src="img/usa.png">USA
-                                    office</a></li>
-                            <li><a href="contact.html#office-location"><img class="addressicon" src="img/uk.png">UK
-                                    office</a></li>
-                        </ul>
-                    </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Corporate Offices</h5>
+                    <ul class="list-unstyled footer-links office-links">
+                        <li><a href="contact.html#office-location"><img class="flag-icon" src="img/india.png"
+                                    alt="India"> India Office</a></li>
+                        <li><a href="contact.html#office-location"><img class="flag-icon" src="img/usa.png" alt="USA">
+                                USA Office</a></li>
+                        <li><a href="contact.html#office-location"><img class="flag-icon" src="img/uk.png" alt="UK"> UK
+                                Office</a></li>
+                    </ul>
                 </div>
-                <div class="col-lg-3 col-sm-6 sm-padding">
-                    <div class="widget-content">
-                        <h4>Contact</h4>
-                        <ul class="widget-links">
-                            <li>
-                                <a target="_blank" class="small-text white" href="mailto:support@groupin.app">
-                                    <i class="fas fa-envelope"></i> &nbsp;support@groupin.app
-                                </a>
-                            </li>
-                            <li>
-                                <a class="small-text white" href="tel://8008005566">
-                                    <i class="fas fa-phone"></i> &nbsp;+917799101111, 8008005566
-                                </a>
-                            </li>
-                            <li>
-                                <a class="small-text white" href="tel://302 666 0990">
-                                    <i class="fas fa-phone"></i> &nbsp;+1 302 666 0990
-                                </a>
-                            </li>
-                            <li>
-                                <a class="small-text white" href="javascript:void();">
-                                    <i class="fas fa-fax"></i> &nbsp;+1 302 666 0992
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Contact</h5>
+                    <ul class="list-unstyled footer-contact-info">
+                        <li>
+                            <a href="mailto:support@groupin.app">
+                                <i class="fas fa-envelope"></i> support@groupin.app
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel://8008005566">
+                                <i class="fas fa-phone"></i> +91 7799101111, 8008005566
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel://3026660990">
+                                <i class="fas fa-phone"></i> +1 302 666 0990
+                            </a>
+                        </li>
+                        <li>
+                            <span class="text-muted">
+                                <i class="fas fa-fax"></i> +1 302 666 0992
+                            </span>
+                        </li>
+                    </ul>
                 </div>
+
             </div>
-            <div class="text-center">
-                <p class="mb-4">
-                    <img style="width: 80px; vertical-align: middle;" alt="Make In India" class="mb-2"
-                        src="img/Make_In_India.png"><br>
-                    Initiative With <span class="color-red">❤</span>, Made in India, for the 🌏.
-                </p>
-            </div>
-            <div class="text-center">
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/angel list.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/20240620_104737_0000.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/20240620_104828_0000.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/logo-dnb.svg"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/logo-sam.svg"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/everify.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/ISO-e1538996534469.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/logo_meitygov@2x.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/msme-logo-500x500.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/startup-india.png"></div>
-                <div class="footer-certification-con"><img alt="image" class="footer-certification-img"
-                        src="img/thub-logo.png"></div>
-            </div>
-            <div class="footer-section">
-                <div class="row p-0 m-0">
-                    <div class="col-12 col-lg-6">
-                        <ul
-                            class="footer-inline-links d-flex justify-content-center justify-content-lg-start flex-wrap flex-lg-nowrap">
-                            <li><a class="pl-0" href="privacy-policy.html">Privacy Policy</a></li>
-                            <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
-                            <li><a href="sms-privacy-policy.html">SMS Privacy Policy</a></li>
-                            <li><a href="service-agreement-policy.html">Service Agreement Policy</a></li>
-                            <li><a href="disclaimer.html">Disclaimer</a></li>
-                            <li><a href="eula.html">EULA</a></li>
-                            <li><a href="intellectual-property.html">Intellectual Property</a></li>
-                        </ul>
-                    </div>
-                    <div class="col-12 col-lg-6 text-center text-lg-right">
-                        <p>&copy;<span id="currentYear"></span>GroupIN Solutions India Pvt. Ltd.</p>
+
+            <hr class="footer-divider">
+
+            <div class="row py-5 text-center">
+
+                <div class="col-12 mb-4">
+                    <img style="width: 130px;" alt="Make In India" class="mb-2" src="img/Make_In_India.png">
+                    <p class="mb-0 text-muted mt-2" style="font-size: 0.95rem;">
+                        Initiative With <span class="text-danger">❤</span>, Made in India, for the 🌏.
+                    </p>
+                </div>
+
+                <div class="col-12 mt-4">
+                    <div class="d-flex flex-wrap justify-content-center align-items-center mx-auto trust-badges"
+                        style="column-gap: 2.5rem; row-gap: 1.5rem; max-width: 1050px;">
+                        <img alt="AngelList" class="cert-img" src="img/angel list.png">
+                        <img alt="Cert 1" class="cert-img" src="img/20240620_104737_0000.png">
+                        <img alt="Cert 2" class="cert-img" src="img/20240620_104828_0000.png">
+                        <img alt="DNB" class="cert-img" src="img/logo-dnb.svg">
+                        <img alt="SAM" class="cert-img" src="img/logo-sam.svg">
+                        <img alt="E-Verify" class="cert-img" src="img/everify.png">
+                        <img alt="ISO" class="cert-img" src="img/ISO-e1538996534469.png">
+                        <img alt="MeitY" class="cert-img" src="img/logo_meitygov@2x.png">
+                        <img alt="MSME" class="cert-img" src="img/msme-logo-500x500.png">
+                        <img alt="Startup India" class="cert-img" src="img/startup-india.png">
+                        <img alt="T-Hub" class="cert-img" src="img/thub-logo.png">
                     </div>
                 </div>
-            </div><!-- /.footer-section -->
+
+            </div>
+
+            <hr class="footer-divider mb-4">
+
+            <div class="row align-items-center bottom-legal-bar pb-3">
+
+                <div class="col-xl-9 col-lg-8 text-center text-lg-start mb-3 mb-lg-0">
+                    <ul class="list-inline mb-0 legal-links d-flex flex-wrap justify-content-center justify-content-lg-start"
+                        style="gap: 24px;">
+                        <li class="list-inline-item m-0"><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li class="list-inline-item m-0"><a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                        </li>
+                        <li class="list-inline-item m-0"><a href="sms-privacy-policy.html">SMS Privacy Policy</a></li>
+                        <li class="list-inline-item m-0"><a href="service-agreement-policy.html">Service Agreement
+                                Policy</a></li>
+                        <li class="list-inline-item m-0"><a href="disclaimer.html">Disclaimer</a></li>
+                        <li class="list-inline-item m-0"><a href="eula.html">EULA</a></li>
+                        <li class="list-inline-item m-0"><a href="intellectual-property.html">Intellectual Property</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 text-center text-lg-end">
+                    <p class="mb-1 copyright-text">&copy; 2026 GroupIN Solutions India Pvt. Ltd.</p>
+                    <p class="mb-0" style="color: #6c757d; font-size: 0.8rem; letter-spacing: 0.5px;">
+                        Designed By <span style="color: #9aa0a6; font-weight: 500;">SK Design Studio</span>
+                    </p>
+                </div>
+
+            </div>
         </div>
+
         <script
             type="text/javascript"> _linkedin_partner_id = "8197628"; window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || []; window._linkedin_data_partner_ids.push(_linkedin_partner_id); </script>
         <script
             type="text/javascript"> (function (l) { if (!l) { window.lintrk = function (a, b) { window.lintrk.q.push([a, b]) }; window.lintrk.q = [] } var s = document.getElementsByTagName("script")[0]; var b = document.createElement("script"); b.type = "text/javascript"; b.async = true; b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js"; s.parentNode.insertBefore(b, s); })(window.lintrk); </script>
         <noscript> <img height="1" width="1" style="display:none;" alt=""
                 src="https://px.ads.linkedin.com/collect/?pid=8197628&fmt=gif" /> </noscript>
-    </footer><!--/.widget-section-->
+
+        <script>
+            // Auto-update copyright year (Fixed to output just the year)
+            document.getElementById("currentYear").textContent = new Date().getFullYear();
+        </script>
+    </footer>
+
+    <!--/.widget-section-->
     <a data-scroll href="#header" id="scroll-to-top"><i class="fas fa-arrow-up"></i></a>
 
-
-
     <!-- Enquery Form Start-->
-    <div class="ftco_enquiry_btn" onclick="return show_enquiry_form();">
-        <span class="ftco_enq_comment">
-            <i class="far fa-comment-dots"></i>
-        </span>
-        <span class="ftco_enq_phone">
-            <i class="fas fa-phone"></i>
-        </span>
+    <div class="gmi-enq-trigger" id="gmiEnqTriggerBtn">
+        <i class="fas fa-comment-dots"></i>
+        <div class="gmi-enq-pulse"></div>
     </div>
-    <div class="ftco_enquiry_warp">
-        <div class="ftco_enquiry_header">
-            <h3 class="mb-2">Hi, There</h3>
-            <p>Feel free to ask us anything. We are always open.</p>
-            <span class="ftco_enquiry_close" onclick="return close_enquiry_form();"><i class="fas fa-times"></i></span>
+
+    <div class="gmi-enq-panel" id="gmiEnquiryPanel">
+
+        <div class="gmi-enq-header">
+            <div>
+                <h4 class="mb-1 fw-bold text-dark">Hi, There <i class="fas fa-hand-sparkles text-warning ms-1"></i></h4>
+                <p class="mb-0 text-muted" style="font-size: 0.85rem;">Fill this out and we'll connect on WhatsApp!</p>
+            </div>
+            <button class="gmi-enq-close" id="gmiEnqCloseBtn">
+                <i class="fas fa-times"></i>
+            </button>
         </div>
-        <div class="ftco_enquiry_body">
-            <div class="ftco_enquiry_body_inner mb-3">
-                <form class="inline-form" id="ftco_enquiry_form">
-                    <div class="mb-3 full_name_div">
-                        <select class="form-control shadow-none" id="enq_partner_type" name="enq_partner_type">
-                            <option value="" selected="">Select a partner</option>
-                            <option value="PAR">Partner</option>
-                            <option value="CP">Channel Partner</option>
-                            <option value="GE">General Enquiry</option>
-                        </select>
-                        <span class="errors" id="error_enq_partner_type"></span>
+
+        <div class="gmi-enq-body">
+            <form id="gmiWhatsAppForm" onsubmit="sendToWhatsApp(event)">
+
+                <div class="gmi-input-group">
+                    <select class="gmi-input" id="wq_type" required>
+                        <option value="" disabled selected hidden>Select Enquiry Type</option>
+                        <option value="Partner">Partner</option>
+                        <option value="Channel Partner">Channel Partner</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                    </select>
+                </div>
+
+                <div class="gmi-input-group">
+                    <input type="text" class="gmi-input" id="wq_name" placeholder="Full Name" required minlength="3">
+                </div>
+
+                <div class="row g-2">
+                    <div class="col-6">
+                        <div class="gmi-input-group">
+                            <input type="text" class="gmi-input" id="wq_phone" placeholder="Mobile Number"
+                                pattern="[0-9]{10}" title="10 digit mobile number" required>
+                        </div>
                     </div>
-                    <div class="mb-3 enq_full_name_div">
-                        <input minlength="3" type="text" class="form-control shadow-none required" id="enq_full_name"
-                            name="enq_full_name" placeholder="Full Name">
-                        <span class="errors" id="error_enq_full_name"></span>
+                    <div class="col-6">
+                        <div class="gmi-input-group">
+                            <input type="text" class="gmi-input" id="wq_purpose" placeholder="Purpose" required>
+                        </div>
                     </div>
-                    <div class="mb-3 enq_mobile_number_div">
-                        <input minlength="10" maxlength="10" pattern="[7-9]{1}[0-9]{9}" type="text"
-                            class="form-control shadow-none required" id="enq_mobile_number" name="enq_mobile_number"
-                            placeholder="Mobile Number">
-                        <span class="errors" id="error_enq_mobile_number"></span>
-                    </div>
-                    <div class="mb-3 enq_email_address_div">
-                        <input type="email" class="form-control shadow-none required" id="enq_email_address"
-                            name="enq_email_address" placeholder="Email Address">
-                        <span class="errors" id="error_enq_email_address"></span>
-                    </div>
-                    <div class="mb-3 enq_purpose_div">
-                        <input type="text" class="form-control shadow-none required" id="enq_purpose" name="enq_purpose"
-                            placeholder="Purpose">
-                        <span class="errors" id="error_enq_purpose"></span>
-                    </div>
-                    <div class="mb-3 enq_message_div">
-                        <textarea rows="3" class="form-control shadow-none required" id="enq_message" name="enq_message"
-                            placeholder="Enter your message"></textarea>
-                        <span class="errors" id="error_enq_message"></span>
-                    </div>
-                </form>
-            </div>
-            <div class="mb-0 text-center" id="auth-form-button">
-                <button type="button" name="btn_submit" id="btn_send_enq_form"
-                    class="default-btn btn_submit formsubmited" onclick="return submit_enquiry('ftco_enquiry_form');">
-                    Submit
-                    <span></span>
+                </div>
+
+                <div class="gmi-input-group">
+                    <input type="email" class="gmi-input" id="wq_email" placeholder="Email Address" required>
+                </div>
+
+                <div class="gmi-input-group">
+                    <textarea class="gmi-input" id="wq_message" rows="3" placeholder="How can we help you?"
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="gmi-btn-whatsapp">
+                    <i class="fab fa-whatsapp me-2" style="font-size: 1.2rem;"></i> Continue to WhatsApp
                 </button>
-            </div>
+
+            </form>
         </div>
     </div>
     <!-- Enquery Form End-->
-    <!-- jQuery Lib -->
 
+    <!-- jQuery Lib -->
     <script src="js/vendor/jquery-1.12.4.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/jquery.slicknav.min.js"></script>
     <script src="js/owl.carousel.min.js"></script>
@@ -1576,68 +2308,10 @@
     <script src="js/pricing-switcher.js"></script>
     <script src="js/contact.js"></script>
     <script src="js/enquiry.js"></script>
- <script>
-        let currentSlide = 0;
-        
-        const slides = [
-            {
-                title: "AI Automation Tool",
-                content: `<p class="para2">We've created India's first comprehensive Conversational Commerce Platform with three
-                    powerful features:</p><br>
-                    1st - Chat Broadcast with Shopping Cart<br>
-                    2nd - Service Booking with Payments<br>
-                    3rd - Calendar Scheduling with Payments
-                   <p class="para3"> All powered by instant UPI payments, and all happening right within a chat conversation. </p>`
-            },
-            {
-                title: "Calendar Booking with Payments.",
-                content: `<p class="para_heading">Integrates scheduling for doctors, lawyers, coaches, and event organizers. Share your calendar in chat showing available dates, times, and rates. Customers select slots, confirm, and pay instantly via UPI. Automatic calendar invitations prevent double bookings and ensure seamless appointment management.</p>`
-            },
-            {
-                title: "Service Booking with Payments.",
-                content: `<p class="para_heading">Streamlines appointments for salons, repairs, tutoring, consulting, and fitness. Share service options with duration, price, and availability directly in chat. Customers select, book, and pay instantly via UPI—no phone calls or payment delays. Confirmations are automatic, appointments secured professionally.</p>`
-                },
-                {
-                    title: "Chat Broadcast with Shopping Cart",
-                    content: `<p class="para_heading">Enables instant product sharing to thousands of customers. Browse items, view details, and add to cart without leaving the chat. Customers checkout seamlessly using any UPI app. Receive instant confirmations and process orders immediately—all in one conversation.</p>`
-                }
-        ];
-        
-       const totalSlides = slides.length;
 
-        function showSlide(index) {
-            const titleEl = document.getElementById('sliderTitle');
-            const contentEl = document.getElementById('sliderContent');
-            
-            
-            titleEl.style.opacity = '0';
-            contentEl.style.opacity = '0';
-            
-            
-            setTimeout(() => {
-                titleEl.innerHTML = slides[index].title;
-                contentEl.innerHTML = slides[index].content;
-                
-                
-                titleEl.style.opacity = '1';
-                contentEl.style.opacity = '1';
-            }, 300);
-        }
-
-        function nextSlide() {
-            currentSlide = (currentSlide + 1) % totalSlides;
-            showSlide(currentSlide);
-        }
-
-        function previousSlide() {
-            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
-            showSlide(currentSlide);
-        }
-
-        showSlide(currentSlide);
-    </script>
     <style>
-        #sliderTitle, #sliderContent {
+        #sliderTitle,
+        #sliderContent {
             transition: opacity 0.3s ease-in-out;
         }
     </style>
